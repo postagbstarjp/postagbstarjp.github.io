@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>雑感</title>
+    <link>https://postagbstarjp.github.io/thoughts/</link>
+    <description>大学教育、研究、社会や文化についての私論・随筆、映画・書籍・音楽の感想や評論を掲載する、中島淳一の雑感。 公開時刻が不明な記事は日付のみを記載します。</description>
+    <language>ja</language>
+    <atom:link href="https://postagbstarjp.github.io/thoughts/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>時代についていくのが難しくなる年齢 ― 映画『異動辞令は音楽隊！』</title>
+      <link>https://postagbstarjp.github.io/thoughts/offbeat-cops/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/offbeat-cops/</guid>
+      <description>五十五歳の刑事が警察音楽隊に異動する映画を通じて、AI時代の仕事観の変化と、新しい世界に楽しみを見いだすことについて考えます。</description>
+      <category>映画評論</category>
+      <dc:date>2026-11-29</dc:date>
+    </item>
+    <item>
+      <title>音声配信を続けてきた私が、再び文章を書く理由</title>
+      <link>https://postagbstarjp.github.io/thoughts/return-to-writing/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/return-to-writing/</guid>
+      <description>AIの進歩によって文章を書く手間が減り、音声配信と文章の使い分けが変わってきたことを、日々の思考を記録するという目的から考えます。</description>
+      <category>私論・雑感</category>
+      <dc:date>2026-11-29</dc:date>
+    </item>
+    <item>
+      <title>かつてロシアで働いた人間として思うこと</title>
+      <link>https://postagbstarjp.github.io/thoughts/russia-lost-future/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/russia-lost-future/</guid>
+      <description>ロシアの大学で働いた経験をもとに、ウクライナ侵攻によって失われたロシアの発展の可能性と、世代交代の問題について考えます。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>学生に耳の痛いことを言うという仕事</title>
+      <link>https://postagbstarjp.github.io/thoughts/student-guidance/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/student-guidance/</guid>
+      <description>学生指導の記録を残すようになった経験をもとに、教育上必要な指導とハラスメント対策、AI時代の大学における人間関係について考えます。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>研究をしていなくても、報告書は書ける</title>
+      <link>https://postagbstarjp.github.io/thoughts/ai-research-reports/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/ai-research-reports/</guid>
+      <description>生成AIによる研究報告の作成と検証の負担の差、真面目な学生への影響、大学院教育の制度を見直す必要性についての私論。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-25</dc:date>
+    </item>
+    <item>
+      <title>「あいつには勝てない」で終わる人たち</title>
+      <link>https://postagbstarjp.github.io/thoughts/academic-comparison/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/academic-comparison/</guid>
+      <description>難関大学で自分より優秀な同期を見て研究を諦める人への違和感。大学受験の一元的な序列と、研究で多様な能力を生かすことについての私論。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-22</dc:date>
+    </item>
+    <item>
+      <title>研究者の養成が、研究の負担になる時代</title>
+      <link>https://postagbstarjp.github.io/thoughts/ai-researcher-training/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/ai-researcher-training/</guid>
+      <description>AIで研究が効率化する一方、若い研究者の訓練機会が揺らいでいる。学位審査後の会話をきっかけに、大学院教育と研究者養成の難しさを論じます。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-21</dc:date>
+    </item>
+    <item>
+      <title>「大発見」は記者会見で決めるものではない</title>
+      <link>https://postagbstarjp.github.io/thoughts/great-discovery-press-conference/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/great-discovery-press-conference/</guid>
+      <description>STAP細胞とBICEP2の発表を通じて、研究成果を「大発見」と宣伝する風潮と、異論や検証に生じる負担を論じます。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-15</dc:date>
+    </item>
+    <item>
+      <title>大学入試の結果は、いつまで人を評価するのか</title>
+      <link>https://postagbstarjp.github.io/thoughts/university-entrance-exams/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/university-entrance-exams/</guid>
+      <description>筆記試験の公平さと学校歴による人物評価について。入学時の成績を生涯の評価に用いる日本社会への疑問を、自身の経験から綴る。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-15</dc:date>
+    </item>
+  </channel>
+</rss>

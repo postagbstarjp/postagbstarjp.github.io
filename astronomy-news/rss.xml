@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>天文学ニュースウォッチ</title>
+    <link>https://postagbstarjp.github.io/astronomy-news/</link>
+    <description>世界各地の大学・研究機関が発表した天文学の研究成果や観測計画を、日本語で紹介します。中国語圏の研究動向にも重点を置いています。 公開時刻が不明な記事は日付のみを記載します。</description>
+    <language>ja</language>
+    <atom:link href="https://postagbstarjp.github.io/astronomy-news/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026年11月28日号</title>
+      <link>https://postagbstarjp.github.io/astronomy-news/2026/2026-11-28/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/astronomy-news/2026/2026-11-28/</guid>
+      <description>近傍銀河の暗黒物質、太陽風を伝わる波、宇宙誕生から間もない時代の巨大ブラックホールなどを取り上げます。</description>
+      <category>天文学ニュースウォッチ</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+  </channel>
+</rss>
