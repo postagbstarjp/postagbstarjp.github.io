@@ -6,6 +6,7 @@
     <description>中島の研究ウォッチ、天文学ニュースウォッチ、雑感の新着記事を公開日順に掲載します。 公開時刻が不明な記事は日付のみを記載します。</description>
     <language>ja</language>
     <atom:link href="https://postagbstarjp.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
       <title>時代についていくのが難しくなる年齢 ― 映画『異動辞令は音楽隊！』</title>
       <link>https://postagbstarjp.github.io/thoughts/offbeat-cops/</link>

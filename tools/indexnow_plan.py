@@ -268,17 +268,19 @@ def verify_queue(db, sha, pages, now, get=site_get):
     return checks
 
 
-def simulate_batch(db, sha, key, send, now):
-    """Exercise the transport contract with a fixture. This is never called by the CLI."""
+def dispatch_batch(db, sha, key, send, now, paths=None):
+    """Reserve and send one eligible batch, with an optional allowlist."""
     with db:
         db.execute("BEGIN IMMEDIATE")
         if latest(db)[0] != sha:
             raise ValueError("Checks belong to a superseded deployment")
         eligible = []
         for origin, path, _ in ready(db, now):
+            if paths is not None and path not in paths:
+                continue
             check = db.execute("SELECT valid,checked FROM checks WHERE sha=? AND path=? AND candidate_sha=?",
                                (sha, path, origin)).fetchone()
-            if check and check[0] and now - datetime.fromisoformat(check[1]) <= timedelta(minutes=10):
+            if check and check[0] and timedelta(0) <= now - datetime.fromisoformat(check[1]) <= timedelta(minutes=10):
                 eligible.append((origin, path))
         eligible = eligible[:MAX_BATCH]
         if not eligible:
