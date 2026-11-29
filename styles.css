@@ -1621,3 +1621,57 @@ h1 span[lang="en"] {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Shared links sit below the home menu and before the footer's existing content. */
+.site-common-nav {
+  font-family: var(--serif);
+  font-size: .87rem;
+  line-height: 1.5;
+}
+
+.site-common-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: .64em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-common-nav li {
+  display: inline-flex;
+  align-items: center;
+  gap: .64em;
+}
+
+.site-common-nav li + li::before {
+  content: "";
+  inline-size: .22em;
+  block-size: .22em;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: .6;
+}
+
+.site-common-nav a {
+  display: inline-block;
+  padding-block: .4rem;
+  white-space: nowrap;
+}
+
+.home-page .header-inner > .site-common-nav {
+  grid-column: 1 / -1;
+  padding-block: .12rem .45rem;
+  color: var(--accent);
+}
+
+.home-page .header-inner > .site-common-nav ul { justify-content: flex-end; }
+.site-footer .site-common-nav { flex: 0 0 100%; margin-block-end: .65rem; }
+.site-footer .site-common-nav a { text-decoration-line: underline; }
+.home-page .footer-inner { flex-wrap: wrap; row-gap: .75rem; }
+.home-page .footer-inner .site-common-nav { margin-block-end: 0; }
+
+@media (max-width: 960px) {
+  .home-page .header-inner > .site-common-nav ul { justify-content: flex-start; }
+}

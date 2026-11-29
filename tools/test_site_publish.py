@@ -36,11 +36,12 @@ class PublishingTests(unittest.TestCase):
     def write_page(self, path, body="", head="", title="仮記事", description="概要"):
         file = self.root / publish.source_path(path)
         file.parent.mkdir(parents=True, exist_ok=True)
-        anchor = '<ul class="external-links media-links"></ul>' if path == "/" else ""
+        header = '<header><nav class="home-nav"><a href="/profile/">プロフィール</a></nav></header>' if path == "/" else ""
+        footer = '<footer class="site-footer"><div class="footer-inner"><p>既存フッター</p></div></footer>'
         html = (
             f'<html lang="ja"><head><link rel="canonical" href="{publish.SITE + path}">'
             f'<meta name="description" content="{description}">{head}</head>'
-            f'<body><h1>{title}</h1>{body}        {anchor}'
+            f'<body>{header}<main><h1>{title}</h1>{body}</main>{footer}'
             f'<script src="{publish.BEACON}"></script></body></html>\n'
         )
         file.write_bytes(html.encode())
@@ -158,7 +159,28 @@ class PublishingTests(unittest.TestCase):
             self.assertEqual(self.build(), outputs)
         after = file.read_bytes().decode()
         self.assertEqual(after.count('type="application/ld+json"'), 1)
-        self.assertEqual(publish.without_block(after, publish.HEAD_MARKER).encode(), before)
+        clean = publish.without_block(publish.without_block(after, publish.HEAD_MARKER), publish.FOOTER_MARKER)
+        self.assertEqual(clean.encode(), before)
+
+    def test_shared_navigation_is_generated_in_the_header_and_footers(self):
+        home = self.root / "index.html"
+        legacy = f"<!-- {publish.HOME_MARKER} -->\n<p>旧リンク群</p>\n<!-- /{publish.HOME_MARKER} -->\n"
+        home.write_bytes(home.read_bytes().replace(b"</main>", legacy.encode() + b"</main>"))
+        outputs = self.build()
+        links = ["/updates/", "/rss.xml", "/archive/"]
+        for url in CHANNELS:
+            with self.subTest(url=url):
+                html = outputs[publish.source_path(url)].decode()
+                foot = html.split('<footer class="site-footer">')[1].split("</footer>")[0]
+                self.assertEqual(re.findall(r'<li><a href="([^"]+)">', foot), links)
+                self.assertEqual(html.count('class="site-common-nav"'), 2 if url == "/" else 1)
+                if url == "/":
+                    self.assertNotIn("旧リンク群", html)
+                    head = html.split('<nav class="home-nav"')[1].split("</header>")[0]
+                    self.assertEqual(re.findall(r'<li><a href="([^"]+)">', head), links)
+        for file, content in outputs.items():
+            publish.write_generated(self.root / file, content)
+        self.assertEqual(self.build(), outputs)
 
     def test_channel_limits_leave_full_updates_list(self):
         pages = [f"/paper-watch/item-{i:02d}/" for i in range(61)]

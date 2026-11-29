@@ -42,6 +42,7 @@ SITEMAP = "http://www.sitemaps.org/schemas/sitemap/0.9"
 SITE_ZONE = timezone(timedelta(hours=8))
 HEAD_MARKER = "site-publish head"
 HOME_MARKER = "site-publish links"
+FOOTER_MARKER = "site-publish footer navigation"
 BEACON = "https://static.cloudflareinsights.com/beacon.min.js"
 
 for prefix, uri in (("atom", ATOM), ("dc", DC), ("dcterms", DCTERMS)):
@@ -215,18 +216,45 @@ def without_block(source, marker):
     return result
 
 
-def insert_block(source, anchor, marker, content):
+def insert_block(source, anchor, marker, content, *, after=False):
     if source.count(anchor) != 1:
         raise ValueError(f"Expected one {anchor!r} insertion point for {marker}")
     newline = "\r\n" if "\r\n" in source else "\n"
     block = newline.join((f"<!-- {marker} -->", content, f"<!-- /{marker} -->", ""))
-    return source.replace(anchor, block + anchor, 1)
+    return source.replace(anchor, anchor + block if after else block + anchor, 1)
+
+
+def common_navigation(source, *, header=False):
+    if header:
+        pattern = r'<nav class="home-nav"[^>]*>[\s\S]*?</nav>(?:\r?\n)?'
+        marker = HOME_MARKER
+        label = "サイト共通メニュー"
+        indent = "      "
+    else:
+        pattern = r'<footer class="site-footer">\s*<div class="footer-inner">(?:\r?\n)?'
+        marker = FOOTER_MARKER
+        label = "フッターのサイト共通メニュー"
+        indent = "      "
+    anchors = re.findall(pattern, source)
+    if len(anchors) != 1:
+        raise ValueError(f"Expected one navigation insertion point for {marker}")
+    newline = "\r\n" if "\r\n" in source else "\n"
+    markup = newline.join((
+        f'<nav class="site-common-nav" aria-label="{label}">',
+        "  <ul>",
+        '    <li><a href="/updates/">新着記事</a></li>',
+        '    <li><a href="/rss.xml">RSSで購読</a></li>',
+        '    <li><a href="/archive/">サイト総目録</a></li>',
+        "  </ul>",
+        "</nav>",
+    ))
+    return insert_block(source, anchors[0], marker, indent + markup.replace(newline, newline + indent), after=True)
 
 
 def read_page(root, path):
     source = (root / source_path(path)).read_bytes().decode("utf-8")
     clean = without_block(without_block(source, HEAD_MARKER), HOME_MARKER)
-    page = Page(path, clean)
+    page = Page(path, without_block(clean, FOOTER_MARKER))
     if page.canonicals != [page.url] or page.excluded:
         raise ValueError(f"{path}: expected a self-canonical, indexable page")
     if len(page.select("h1")) != 1 or not page.title:
@@ -669,8 +697,9 @@ def build(root, now, date_rows=None):
     for channel, (path, _, _) in FEEDS.items():
         entries = ordered if channel == UPDATES else [a for a in ordered if a.channel == channel]
         outputs[Path(path.lstrip("/"))] = rss(channel, entries, pages.get(channel))
-    outputs[source_path(UPDATES)] = updates_html(ordered, pages["/"].beacons[0]).encode("utf-8")
-    outputs[source_path(ARCHIVE)] = archive_html(paths, pages, pages["/"].beacons[0]).encode("utf-8")
+    beacon = pages["/"].beacons[0]
+    outputs[source_path(UPDATES)] = common_navigation(updates_html(ordered, beacon)).encode("utf-8")
+    outputs[source_path(ARCHIVE)] = common_navigation(archive_html(paths, pages, beacon)).encode("utf-8")
     for path, page in pages.items():
         additions = []
         if not page.structured:
@@ -688,13 +717,8 @@ def build(root, now, date_rows=None):
             newline = "\r\n" if "\r\n" in source else "\n"
             source = insert_block(source, "</head>", HEAD_MARKER, newline.join(additions))
         if path == "/":
-            source = insert_block(
-                source, "        <ul class=\"external-links media-links\">", HOME_MARKER,
-                '        <p><a class="section-link" href="/updates/">新着記事</a> · '
-                '<a class="section-link" href="/rss.xml">RSSで購読</a> · '
-                '<a class="section-link" href="/archive/">サイト総目録</a></p>',
-            )
-        outputs[source_path(path)] = source.encode("utf-8")
+            source = common_navigation(source, header=True)
+        outputs[source_path(path)] = common_navigation(source).encode("utf-8")
     return outputs
 
 
