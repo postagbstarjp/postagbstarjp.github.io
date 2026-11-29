@@ -1,5 +1,4 @@
 /* Research Watch extends the shared article typography without changing research pages. */
-.home-page .home-nav { flex-wrap: wrap; }
 .watch-page .paper-name, .watch-page .paper-authors { overflow-wrap: anywhere; }
 .watch-page .article-return { display: flex; flex-wrap: wrap; gap: 1rem 2rem; }
 .watch-page .research-figure { max-width: 760px; margin-inline: auto; }
@@ -92,7 +91,6 @@
   }
 }
 @media (max-width: 600px) {
-  .home-page .home-nav { display: grid; grid-template-columns: repeat(3, auto); column-gap: 14px; row-gap: 0; }
   .watch-list { column-count: 1; column-rule: none; }
   .watch-list > li { padding: 22px 0; }
   .watch-thumbnail { max-width: 100%; }
