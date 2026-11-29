@@ -1,0 +1,426 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>新着記事</title>
+    <link>https://postagbstarjp.github.io/updates/</link>
+    <description>中島の研究ウォッチ、天文学ニュースウォッチ、雑感の新着記事を公開日順に掲載します。 公開時刻が不明な記事は日付のみを記載します。</description>
+    <language>ja</language>
+    <atom:link href="https://postagbstarjp.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>時代についていくのが難しくなる年齢 ― 映画『異動辞令は音楽隊！』</title>
+      <link>https://postagbstarjp.github.io/thoughts/offbeat-cops/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/offbeat-cops/</guid>
+      <description>五十五歳の刑事が警察音楽隊に異動する映画を通じて、AI時代の仕事観の変化と、新しい世界に楽しみを見いだすことについて考えます。</description>
+      <category>映画評論</category>
+      <dc:date>2026-11-29</dc:date>
+    </item>
+    <item>
+      <title>音声配信を続けてきた私が、再び文章を書く理由</title>
+      <link>https://postagbstarjp.github.io/thoughts/return-to-writing/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/return-to-writing/</guid>
+      <description>AIの進歩によって文章を書く手間が減り、音声配信と文章の使い分けが変わってきたことを、日々の思考を記録するという目的から考えます。</description>
+      <category>私論・雑感</category>
+      <dc:date>2026-11-29</dc:date>
+    </item>
+    <item>
+      <title>2026年11月28日号</title>
+      <link>https://postagbstarjp.github.io/astronomy-news/2026/2026-11-28/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/astronomy-news/2026/2026-11-28/</guid>
+      <description>近傍銀河の暗黒物質、太陽風を伝わる波、宇宙誕生から間もない時代の巨大ブラックホールなどを取り上げます。</description>
+      <category>天文学ニュースウォッチ</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>DG Tauの円盤とジェットを、赤外線スペクトルで読み分ける</title>
+      <link>https://postagbstarjp.github.io/paper-watch/dg-tau-jwst-disk-jets/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/dg-tau-jwst-disk-jets/</guid>
+      <description>JWSTによるDG Tauの分光から、円盤の高温分子ガスとジェットの電離状態を調べ、衝撃で加熱されたガスの冷却モデルを提案しました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>銀河に残る古い星が、かつての伴星の組成を伝える</title>
+      <link>https://postagbstarjp.github.io/paper-watch/gd1-cemp-s-binary-fossil/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/gd1-cemp-s-binary-fossil/</guid>
+      <description>GD-1の星J0930+2902の元素組成と視線速度を調べ、かつてのAGB伴星から物質を受け取ったとする解釈を支持する証拠を得ました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>背景の電波源を使って、銀河の分子ガスを探す</title>
+      <link>https://postagbstarjp.github.io/paper-watch/meerkat-galactic-oh-absorption/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/meerkat-galactic-oh-absorption/</guid>
+      <description>MeerKATで多数の背景電波源を調べ、OH吸収によって天の川銀河の拡散分子ガスの分布を推定しました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>ミラ型変光星に現れる、もう一つの長い周期</title>
+      <link>https://postagbstarjp.github.io/paper-watch/mira-nonlinear-long-secondary-periods/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/mira-nonlinear-long-secondary-periods/</guid>
+      <description>ミラ型変光星の流体計算から、二種類の動径脈動が非線形に作用して基本周期の約20倍の変動を生じるモデルを報告しました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>天の川銀河のノルマ腕は、棒状構造が作る衝撃波なのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/norma-arm-bar-shock/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/norma-arm-bar-shock/</guid>
+      <description>若い大質量星に伴うメーザーの位置と速度を銀河の数値モデルと比較し、ノルマ腕の一部が棒状構造に沿う衝撃波であるとする解釈を提示しました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>原始星の増光は、分子の組成にどれほど長く残るのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/protostar-outburst-chemical-memory/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/protostar-outburst-chemical-memory/</guid>
+      <description>原始星の一時的な増光が、数万年後の周囲の分子組成に残る場合があることを化学反応とガス運動の計算で示しました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>リング星雲の高温ガスに潜む三水素陽イオン</title>
+      <link>https://postagbstarjp.github.io/paper-watch/ring-nebula-h3-ion/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/ring-nebula-h3-ion/</guid>
+      <description>リング星雲の赤外線分光からH₃⁺の回転遷移線が見つかり、中心星の放射を浴びる分子ガスの状態が調べられました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>超新星の爆発と、その前に放出されたガスは同じ向きを持つのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/sn2025kzr-polarization-geometry/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/sn2025kzr-polarization-geometry/</guid>
+      <description>ヘリウムに富む星周物質と衝突する超新星の偏光変化を調べ、爆発の放出物と星周ガスの対称軸が異なる可能性を検討しました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>明るい超巨星のそばにある淡いガスや塵を撮る難しさ</title>
+      <link>https://postagbstarjp.github.io/paper-watch/sphere-evolved-star-diffuse-emission/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/sphere-evolved-star-diffuse-emission/</guid>
+      <description>7個の超巨星を対象に、高コントラスト撮像で淡い星周放射を検出する際の限界を調べました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>三つの星の間で物質が移動するとき</title>
+      <link>https://postagbstarjp.github.io/paper-watch/triple-star-tertiary-mass-transfer/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/triple-star-tertiary-mass-transfer/</guid>
+      <description>外側の星から内側の連星へ物質が移る過程を三次元流体計算で調べ、内側の二星間の距離が質量放出を大きく左右することを示しました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>かつてロシアで働いた人間として思うこと</title>
+      <link>https://postagbstarjp.github.io/thoughts/russia-lost-future/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/russia-lost-future/</guid>
+      <description>ロシアの大学で働いた経験をもとに、ウクライナ侵攻によって失われたロシアの発展の可能性と、世代交代の問題について考えます。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>学生に耳の痛いことを言うという仕事</title>
+      <link>https://postagbstarjp.github.io/thoughts/student-guidance/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/student-guidance/</guid>
+      <description>学生指導の記録を残すようになった経験をもとに、教育上必要な指導とハラスメント対策、AI時代の大学における人間関係について考えます。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-28</dc:date>
+    </item>
+    <item>
+      <title>研究をしていなくても、報告書は書ける</title>
+      <link>https://postagbstarjp.github.io/thoughts/ai-research-reports/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/ai-research-reports/</guid>
+      <description>生成AIによる研究報告の作成と検証の負担の差、真面目な学生への影響、大学院教育の制度を見直す必要性についての私論。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-25</dc:date>
+    </item>
+    <item>
+      <title>「あいつには勝てない」で終わる人たち</title>
+      <link>https://postagbstarjp.github.io/thoughts/academic-comparison/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/academic-comparison/</guid>
+      <description>難関大学で自分より優秀な同期を見て研究を諦める人への違和感。大学受験の一元的な序列と、研究で多様な能力を生かすことについての私論。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-22</dc:date>
+    </item>
+    <item>
+      <title>15年の赤外線観測をつなぐ、M33の変光星カタログ</title>
+      <link>https://postagbstarjp.github.io/paper-watch/m33-15yr-kband-long-period-variables/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/m33-15yr-kband-long-period-variables/</guid>
+      <description>AbdollahiらはM33の中心部で15.11年にわたる近赤外線測光を共通の尺度にそろえ、847天体のカタログを作った。大きな振幅を示す385天体は、周期を調べるためのミラ型候補だ。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-21</dc:date>
+    </item>
+    <item>
+      <title>ミラ型変光星で銀河までの距離を測る</title>
+      <link>https://postagbstarjp.github.io/paper-watch/mira-rubin-zy-period-luminosity/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/mira-rubin-zy-period-luminosity/</guid>
+      <description>NgeowとBhardwajは大マゼラン雲の酸素過剰型ミラ85天体の測光をRubin観測所の測光系にそろえた。周期300日未満で周期光度関係を較正し、近傍銀河でその使い方を試した。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-21</dc:date>
+    </item>
+    <item>
+      <title>12日説から5年超へ、惑星状星雲の中心で回る二つの星</title>
+      <link>https://postagbstarjp.github.io/paper-watch/mpaj1508-long-period-binary/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/mpaj1508-long-period-binary/</guid>
+      <description>Mousleyらは惑星状星雲MPAJ1508-6455の連星を長期分光で追い、5年を超える楕円軌道を求めた。高温の中心星の質量は、大気と軌道からの推定で食い違う。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-21</dc:date>
+    </item>
+    <item>
+      <title>赤色超巨星は、最後にどれほどの物質を失うのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/red-supergiants-lives-deaths-review/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/red-supergiants-lives-deaths-review/</guid>
+      <description>Beasorの招待総説は、赤色超巨星の質量放出率を見積もる方法の違いを整理する。星の晩年に起こる短い放出と、II型超新星の前駆星の推定にどんな不確かさが残るかを論じる。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-21</dc:date>
+    </item>
+    <item>
+      <title>研究者の養成が、研究の負担になる時代</title>
+      <link>https://postagbstarjp.github.io/thoughts/ai-researcher-training/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/ai-researcher-training/</guid>
+      <description>AIで研究が効率化する一方、若い研究者の訓練機会が揺らいでいる。学位審査後の会話をきっかけに、大学院教育と研究者養成の難しさを論じます。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-21</dc:date>
+    </item>
+    <item>
+      <title>「大発見」は記者会見で決めるものではない</title>
+      <link>https://postagbstarjp.github.io/thoughts/great-discovery-press-conference/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/great-discovery-press-conference/</guid>
+      <description>STAP細胞とBICEP2の発表を通じて、研究成果を「大発見」と宣伝する風潮と、異論や検証に生じる負担を論じます。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-15</dc:date>
+    </item>
+    <item>
+      <title>大学入試の結果は、いつまで人を評価するのか</title>
+      <link>https://postagbstarjp.github.io/thoughts/university-entrance-exams/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/university-entrance-exams/</guid>
+      <description>筆記試験の公平さと学校歴による人物評価について。入学時の成績を生涯の評価に用いる日本社会への疑問を、自身の経験から綴る。</description>
+      <category>雑感</category>
+      <dc:date>2026-11-15</dc:date>
+    </item>
+    <item>
+      <title>伴星がいても、星の脈動は変わらないのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/binary-agb-atmospheres-co5bold/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/binary-agb-atmospheres-co5bold/</guid>
+      <description>Tomassiniらは星の大気を三次元で計算し、近くを回る伴星の重力による変化を調べた。今回のモデルでは脈動の周期や振幅の変化は小さい一方、ガスの密度には方向による違いが現れた。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-14</dc:date>
+    </item>
+    <item>
+      <title>銀河の名前を探す先に、論文の「議論」を集める</title>
+      <link>https://postagbstarjp.github.io/paper-watch/galaxywiki-llm-literature/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/galaxywiki-llm-literature/</guid>
+      <description>KoblischkeとBovyは言語モデルで約15万6千本の天文学論文を調べ、4万4千件を超える議論を約1万4千個の銀河ごとに整理した。GalaxyWikiから議論や出典をたどることができる。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-14</dc:date>
+    </item>
+    <item>
+      <title>AIが書いた科学計算コードを、何によって正しいと判断するのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/galpy-ai-coding-validation/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/galpy-ai-coding-validation/</guid>
+      <description>Bovyは銀河力学の計算ライブラリgalpyにGPU計算と自動微分を導入した。AIが実装したコードを、既存版との照合、共通テスト、独立した計算法によってどう検証したかを報告した。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-14</dc:date>
+    </item>
+    <item>
+      <title>恒星のスペクトルを、三次元の大気から計算する</title>
+      <link>https://postagbstarjp.github.io/paper-watch/openmulti3d-stellar-spectra/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/openmulti3d-stellar-spectra/</guid>
+      <description>Hoppeらは恒星大気の三次元構造と、熱平衡から外れた原子の状態を扱うスペクトル合成コードを公開した。金属量の少ない赤色巨星の水素の吸収線などで計算を検証した。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-14</dc:date>
+    </item>
+    <item>
+      <title>星の光をほどいて、失われる物質の量を測る</title>
+      <link>https://postagbstarjp.github.io/paper-watch/sedust-agb-mass-loss/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/sedust-agb-mass-loss/</guid>
+      <description>Mahaniらは矮小銀河NGC 6822の進化星1,610天体の赤外線観測から、星が周囲へ放出するガスと塵の量を推定した。別の推定法との比較から、モデルの仮定による不確かさも示した。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-14</dc:date>
+    </item>
+    <item>
+      <title>とても重い白色矮星は、どのように生まれたのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/ultramassive-white-dwarf-mergers/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/ultramassive-white-dwarf-mergers/</guid>
+      <description>JewettらはGaiaで選んだ高温・大質量の白色矮星候補を分光した。実効温度11,000 K以上を基準とした標本では、太陽の1.3倍を超える質量の白色矮星の約半数が合体で生まれたと推定した。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-14</dc:date>
+    </item>
+    <item>
+      <title>かすかな降着の光から、44組の共生星を見つける</title>
+      <link>https://postagbstarjp.github.io/paper-watch/galah-low-accretion-symbiotic-stars/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/galah-low-accretion-symbiotic-stars/</guid>
+      <description>Munariらは長期分光と多波長観測から、弱い降着を示す44個の新しい共生星を確認しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-07</dc:date>
+    </item>
+    <item>
+      <title>千日を超えて脈打つ星は、なぜ炭素に富むのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/long-period-carbon-mira/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/long-period-carbon-mira/</guid>
+      <description>Suenらは13個の長周期ミラ型変光星を分光し、約1060日の周期と炭素過剰の組成を持つスーパーAGB星候補を報告しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-07</dc:date>
+    </item>
+    <item>
+      <title>星が暗くなる時刻と、動きが変わる時刻のずれを読む</title>
+      <link>https://postagbstarjp.github.io/paper-watch/long-secondary-period-phase-offsets/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/long-secondary-period-phase-offsets/</guid>
+      <description>Skowronらは983個のLSP星の明るさと速度の位相差を比較し、周期と速度振幅も合わせて変動の原因を検討しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-07</dc:date>
+    </item>
+    <item>
+      <title>ネックレス星雲の輪と噴き出すガスは、同時にできたのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/necklace-nebula-kinematics/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/necklace-nebula-kinematics/</guid>
+      <description>Santamaríaらは星雲の画像とガスの速度を三次元モデルで比べ、輪と双極構造に異なる放出の履歴がある可能性を調べています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-07</dc:date>
+    </item>
+    <item>
+      <title>巨星にのみ込まれた小さな伴星は、生き残れるか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/substellar-common-envelope-survivors/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/substellar-common-envelope-survivors/</guid>
+      <description>Mirandaらは共通外層進化を生き残る小さな伴星の数を予測し、外層の構造とエネルギーの仮定への依存を示しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-07</dc:date>
+    </item>
+    <item>
+      <title>AIが出した天文学の数値を、どこまで確かめられるか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/verifiable-astrophysics-agent-pipeline/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/verifiable-astrophysics-agent-pipeline/</guid>
+      <description>ZhouはX線偏光解析を行う半自律AIの仕組みを検証し、数値の出所を追えることと正しさの違いを論じています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-11-07</dc:date>
+    </item>
+    <item>
+      <title>ベテルギウスに伴星がのみ込まれたら</title>
+      <link>https://postagbstarjp.github.io/paper-watch/betelgeuse-potential-red-nova/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/betelgeuse-potential-red-nova/</guid>
+      <description>Leonhardes-Barbozaらはベテルギウスに伴星が存在し合体すると仮定し、その初期の光を計算しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-30</dc:date>
+    </item>
+    <item>
+      <title>ダストで隠せば、弱い爆発に見えるのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/dust-electron-capture-supernovae/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/dust-electron-capture-supernovae/</guid>
+      <description>Takeichiらは爆発の光とダストの相互作用を計算し、赤い突発天体の明るさと色を同時に説明できるか検討しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-30</dc:date>
+    </item>
+    <item>
+      <title>銀河中心の位置を、30年間測り続ける</title>
+      <link>https://postagbstarjp.github.io/paper-watch/galactic-center-sio-reference-frame/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/galactic-center-sio-reference-frame/</guid>
+      <description>Darlingらは銀河中心の15個のSiOメーザー星の30年の観測を統合し、位置の基準とその限界を調べています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-30</dc:date>
+    </item>
+    <item>
+      <title>星のまわりで、分子の鎖はどこまで長くなるのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/irc10216-silicon-carbon-chains/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/irc10216-silicon-carbon-chains/</guid>
+      <description>Millarは炭素星IRC+10216の化学反応網を計算し、観測済みの分子と未検出の長い鎖を比較しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-30</dc:date>
+    </item>
+    <item>
+      <title>赤色巨星の脈動から、銀河の昔をたどる</title>
+      <link>https://postagbstarjp.github.io/paper-watch/lmc-agb-star-formation-history/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/lmc-agb-star-formation-history/</guid>
+      <description>SchultheisらはAGB星の脈動と化学組成を使い、大マゼラン雲の星形成史を二つの年齢較正で調べています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-30</dc:date>
+    </item>
+    <item>
+      <title>7万個の赤色巨星が語る、星の晩年</title>
+      <link>https://postagbstarjp.github.io/paper-watch/oxygen-rich-agb-star-catalog/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/oxygen-rich-agb-star-catalog/</guid>
+      <description>Suhは銀河系と大マゼラン雲の酸素過剰AGB星を比較し、銀河系の70,877天体を収めたカタログを提示しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-30</dc:date>
+    </item>
+    <item>
+      <title>星の鼓動は、メーザーをどう変えるのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/variable-star-molecular-masers/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/variable-star-molecular-masers/</guid>
+      <description>Rudnitskijの2002年の論文は、水メーザーの変動と衝撃波の関係を論じています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-30</dc:date>
+    </item>
+    <item>
+      <title>広い分子線は、本当にガスが激しく動いているからか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/ammonia-multiple-velocity-components/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/ammonia-multiple-velocity-components/</guid>
+      <description>Withersらはアンモニアの複数速度成分を分離し、重なりを考慮すると個々のガスの線幅が小さくなると報告しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-24</dc:date>
+    </item>
+    <item>
+      <title>宇宙の化学反応を、もっと速く計算する</title>
+      <link>https://postagbstarjp.github.io/paper-watch/krome-x-astrochemistry/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/krome-x-astrochemistry/</guid>
+      <description>Lupiらは化学計算ライブラリKROME-Xを提案し、精度と速度を検証しています。高速化の幅は計算条件に依存します。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-24</dc:date>
+    </item>
+    <item>
+      <title>AIは、宇宙にまだ見つかっていない分子を探せるか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/neural-astrochemistry-tmc1/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/neural-astrochemistry-tmc1/</guid>
+      <description>Vargasらは、TMC-1の既知分子から構造と柱密度の関係を学習し、未検出分子の探索候補を提示しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-24</dc:date>
+    </item>
+    <item>
+      <title>酸素に富む星雲で、炭素の分子はどこから生まれるのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/ngc6302-pah-formation/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/ngc6302-pah-formation/</guid>
+      <description>ClarkらはJWSTでNGC 6302のPAH放射を比較し、場所による違いから分子の状態と形成過程を議論しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-24</dc:date>
+    </item>
+    <item>
+      <title>リンを含む新しい分子は、宇宙で見つかるか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/phosphaethynyl-molecules/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/phosphaethynyl-molecules/</guid>
+      <description>WillisらはCPラジカルから新しいリン含有分子ができる経路を計算し、電波探索の可能性を論じています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-24</dc:date>
+    </item>
+    <item>
+      <title>星の大気が広がると、連星間の質量移動はどう変わるか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/shock-chromosphere-mass-transfer/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/shock-chromosphere-mass-transfer/</guid>
+      <description>Bhattacharjeeらは、衝撃波に支えられた巨大星の大気をモデル化し、ロッシュローブを満たす前の質量移動を予測しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-24</dc:date>
+    </item>
+    <item>
+      <title>次世代ALMAは、 星の質量放出をどこまで見せてくれるのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/alma2040-evolved-stars/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/alma2040-evolved-stars/</guid>
+      <description>Velilla-Prietoらは、星の表面と質量放出をより多くの天体で比較するため、将来のALMAに必要な能力を提案しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-20</dc:date>
+    </item>
+    <item>
+      <title>巨大な星を取り巻く、 思いがけない星周シェル</title>
+      <link>https://postagbstarjp.github.io/paper-watch/vx-sgr-circumstellar-shell/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/vx-sgr-circumstellar-shell/</guid>
+      <description>ShapiroはVX Sgrから約0.59 pc離れた弧を報告し、質量放出の履歴と、なお議論が続く星の正体を検討しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-20</dc:date>
+    </item>
+    <item>
+      <title>惑星状星雲が生まれたばかりの姿を探る</title>
+      <link>https://postagbstarjp.github.io/paper-watch/vy-2-2-young-planetary-nebula/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/vy-2-2-young-planetary-nebula/</guid>
+      <description>CalaらはVy 2-2の若い電離ガスを分光し、約210年の運動学的年齢と、連星進化を示唆する証拠を報告しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-10-20</dc:date>
+    </item>
+  </channel>
+</rss>
