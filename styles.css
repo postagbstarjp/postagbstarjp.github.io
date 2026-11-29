@@ -658,15 +658,10 @@ h1 span[lang="en"] {
 .home-page .site-header { padding-top: 27px; }
 .home-page .header-inner {
   display: grid;
-  grid-template-columns: auto 1fr;
-  align-items: baseline;
+  grid-template-columns: minmax(0, 1fr);
   padding-bottom: 0;
 }
-.home-page .site-description {
-  justify-self: end;
-  font-size: 0.66rem;
-  letter-spacing: 0.12em;
-}
+.home-page .site-name { justify-self: start; }
 .home-page .site-name span:first-child {
   font-size: 0.84rem;
   font-weight: 400;
@@ -677,9 +672,9 @@ h1 span[lang="en"] {
   grid-column: 1 / -1;
   display: grid;
   grid-template-columns: repeat(8, max-content);
-  justify-content: space-between;
-  column-gap: 12px;
-  margin-top: 20px;
+  justify-content: start;
+  column-gap: 24px;
+  margin-top: 18px;
   padding-block: 4px;
   border-top: 1px solid var(--line);
   font: 500 .875rem/1.45 var(--sans);
@@ -688,7 +683,7 @@ h1 span[lang="en"] {
 .home-page .home-nav a {
   display: flex;
   align-items: center;
-  min-block-size: 42px;
+  min-block-size: 38px;
   white-space: nowrap;
   text-underline-offset: .4em;
 }
@@ -699,7 +694,7 @@ h1 span[lang="en"] {
 }
 .home-page .header-inner > .site-common-nav ul {
   flex-wrap: nowrap;
-  justify-content: flex-end;
+  justify-content: flex-start;
 }
 .home-page .header-inner > .site-common-nav a {
   display: inline-grid;
@@ -709,16 +704,14 @@ h1 span[lang="en"] {
 }
 @media (max-width: 1100px) {
   .home-page .home-nav {
-    grid-template-columns: repeat(4, minmax(max-content, 1fr));
-  }
-  .home-page .header-inner > .site-common-nav ul {
-    justify-content: flex-start;
+    grid-template-columns: repeat(4, max-content);
   }
 }
 @media (max-width: 600px) {
   .home-page .home-nav {
-    grid-template-columns: repeat(2, minmax(max-content, 1fr));
-    margin-top: 16px;
+    grid-template-columns: repeat(2, max-content);
+    column-gap: 12px;
+    margin-top: 14px;
     padding-block: 2px;
   }
   .home-page .header-inner > .site-common-nav :is(ul, li) {
@@ -1110,7 +1103,6 @@ h1 span[lang="en"] {
   .home-page .site-header { padding-top: 20px; }
   .home-page .site-name span:first-child { font-size: 0.8rem; }
   .home-page .site-name span:last-child { font-size: 0.6rem; letter-spacing: 0.06em; }
-  .home-page .site-description { max-width: 10.5rem; font-size: 0.58rem; line-height: 1.65; text-align: right; letter-spacing: 0.075em; }
   .home-page .intro { grid-template-columns: 1fr; gap: 22px; padding: 32px 0 36px; }
   .home-page .intro-heading { padding-top: 0; }
   .home-page .intro-heading > .eyebrow { margin-bottom: 12px; font-size: 0.65rem; }
