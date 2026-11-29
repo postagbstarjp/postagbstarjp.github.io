@@ -672,21 +672,58 @@ h1 span[lang="en"] {
   font-weight: 400;
   letter-spacing: 0.09em;
 }
+/* Homepage header navigation: the primary grid and a compact utility row. */
 .home-page .home-nav {
   grid-column: 1 / -1;
-  display: flex;
-  justify-content: flex-end;
-  gap: 34px;
-  margin-top: 22px;
-  padding: 12px 0;
+  display: grid;
+  grid-template-columns: repeat(8, max-content);
+  justify-content: space-between;
+  column-gap: 12px;
+  margin-top: 20px;
+  padding-block: 4px;
   border-top: 1px solid var(--line);
-  font-family: var(--sans);
-  font-size: 0.78rem;
-  letter-spacing: 0.06em;
+  font: 500 .875rem/1.45 var(--sans);
+  letter-spacing: .02em;
 }
 .home-page .home-nav a {
-  padding: 3px 0;
-  text-underline-offset: 0.5em;
+  display: flex;
+  align-items: center;
+  min-block-size: 42px;
+  white-space: nowrap;
+  text-underline-offset: .4em;
+}
+.home-page .header-inner > .site-common-nav {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--line);
+  color: var(--accent);
+}
+.home-page .header-inner > .site-common-nav ul {
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+}
+.home-page .header-inner > .site-common-nav a {
+  display: inline-grid;
+  align-items: center;
+  min-block-size: 44px;
+  padding-block: 0;
+}
+@media (max-width: 1100px) {
+  .home-page .home-nav {
+    grid-template-columns: repeat(4, minmax(max-content, 1fr));
+  }
+  .home-page .header-inner > .site-common-nav ul {
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 600px) {
+  .home-page .home-nav {
+    grid-template-columns: repeat(2, minmax(max-content, 1fr));
+    margin-top: 16px;
+    padding-block: 2px;
+  }
+  .home-page .header-inner > .site-common-nav :is(ul, li) {
+    column-gap: .5em;
+  }
 }
 .home-page .intro {
   grid-template-columns: minmax(240px, 0.85fr) minmax(0, 1.45fr);
@@ -1074,8 +1111,6 @@ h1 span[lang="en"] {
   .home-page .site-name span:first-child { font-size: 0.8rem; }
   .home-page .site-name span:last-child { font-size: 0.6rem; letter-spacing: 0.06em; }
   .home-page .site-description { max-width: 10.5rem; font-size: 0.58rem; line-height: 1.65; text-align: right; letter-spacing: 0.075em; }
-  .home-page .home-nav { justify-content: space-between; gap: 6px; margin-top: 18px; padding-block: 8px; font-size: 0.69rem; letter-spacing: 0; }
-  .home-page .home-nav a { padding-block: 7px; }
   .home-page .intro { grid-template-columns: 1fr; gap: 22px; padding: 32px 0 36px; }
   .home-page .intro-heading { padding-top: 0; }
   .home-page .intro-heading > .eyebrow { margin-bottom: 12px; font-size: 0.65rem; }
@@ -1322,11 +1357,6 @@ h1 span[lang="en"] {
   .home-page .ndo-review-feature { padding: 22px 20px; }
   .home-page .ndo-review-feature h2 { font-size: 1.38rem; }
   .home-page .ndo-review-summary { font-size: 0.96rem; }
-}
-
-/* Keep the extended homepage navigation usable at smaller widths. */
-@media (max-width: 960px) {
-  .home-page .home-nav { flex-wrap: wrap; gap: 10px 22px; justify-content: flex-start; }
 }
 
 /* Two editorial notes in a compact newspaper-style section. */
@@ -1660,31 +1690,7 @@ h1 span[lang="en"] {
   white-space: nowrap;
 }
 
-.home-page .header-inner > .site-common-nav {
-  grid-column: 1 / -1;
-  padding-block: .12rem .45rem;
-  color: var(--accent);
-}
-
-.home-page .header-inner > .site-common-nav ul {
-  flex-wrap: nowrap;
-  justify-content: flex-end;
-}
 .site-footer .site-common-nav { flex: 0 0 100%; margin-block-end: .65rem; }
 .site-footer .site-common-nav a { text-decoration-line: underline; }
 .home-page .footer-inner { flex-wrap: wrap; row-gap: .75rem; }
 .home-page .footer-inner .site-common-nav { margin-block-end: 0; }
-
-@media (max-width: 960px) {
-  .home-page .header-inner > .site-common-nav ul { justify-content: flex-start; }
-}
-
-@media (max-width: 600px) {
-  .home-page .header-inner > .site-common-nav ul {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .home-page .header-inner > .site-common-nav li + li::before { content: none; }
-  .home-page .header-inner > .site-common-nav a { padding-block: .75rem; }
-}
