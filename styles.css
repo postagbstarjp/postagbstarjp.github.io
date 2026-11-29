@@ -673,17 +673,17 @@ h1 span[lang="en"] {
   display: grid;
   grid-template-columns: repeat(8, max-content);
   justify-content: start;
-  column-gap: 24px;
-  margin-top: 18px;
-  padding-block: 4px;
+  column-gap: clamp(8px, calc(3vw - 15px), 18px);
+  margin-top: 16px;
+  padding-block: 2px;
   border-top: 1px solid var(--line);
-  font: 500 .875rem/1.45 var(--sans);
-  letter-spacing: .02em;
+  font: 500 clamp(.75rem, calc(.46rem + .6vw), .875rem)/1.4 var(--sans);
+  letter-spacing: -.015em;
 }
 .home-page .home-nav a {
   display: flex;
   align-items: center;
-  min-block-size: 38px;
+  min-block-size: 36px;
   white-space: nowrap;
   text-underline-offset: .4em;
 }
@@ -702,17 +702,21 @@ h1 span[lang="en"] {
   min-block-size: 44px;
   padding-block: 0;
 }
-@media (max-width: 1100px) {
+/* Below the width needed by eight full labels at the minimum type size. */
+@media (max-width: 47.5em) {
   .home-page .home-nav {
     grid-template-columns: repeat(4, max-content);
+    column-gap: 18px;
+    font-size: .875rem;
+    letter-spacing: .02em;
   }
+  .home-page .home-nav a { min-block-size: 38px; }
 }
 @media (max-width: 600px) {
   .home-page .home-nav {
     grid-template-columns: repeat(2, max-content);
     column-gap: 12px;
     margin-top: 14px;
-    padding-block: 2px;
   }
   .home-page .header-inner > .site-common-nav :is(ul, li) {
     column-gap: .5em;
