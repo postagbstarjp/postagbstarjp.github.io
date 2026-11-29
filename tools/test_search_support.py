@@ -179,7 +179,8 @@ class WebSubTests(unittest.TestCase):
         self.assertEqual(self.send.call_count, 2)
 
     def test_feed_metadata_and_deployment_gate(self):
-        plain = publish.rss(publish.UPDATES, [], None)
+        with patch.object(publish, "WEB_SUB_ENABLED", False):
+            plain = publish.rss(publish.UPDATES, [], None)
         with patch.object(publish, "WEB_SUB_ENABLED", True):
             enabled = publish.rss(publish.UPDATES, [], None)
         self.assertEqual(websub.feed_digest(plain, False), websub.feed_digest(enabled, True))
