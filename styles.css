@@ -1666,7 +1666,10 @@ h1 span[lang="en"] {
   color: var(--accent);
 }
 
-.home-page .header-inner > .site-common-nav ul { justify-content: flex-end; }
+.home-page .header-inner > .site-common-nav ul {
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+}
 .site-footer .site-common-nav { flex: 0 0 100%; margin-block-end: .65rem; }
 .site-footer .site-common-nav a { text-decoration-line: underline; }
 .home-page .footer-inner { flex-wrap: wrap; row-gap: .75rem; }
@@ -1674,4 +1677,14 @@ h1 span[lang="en"] {
 
 @media (max-width: 960px) {
   .home-page .header-inner > .site-common-nav ul { justify-content: flex-start; }
+}
+
+@media (max-width: 600px) {
+  .home-page .header-inner > .site-common-nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .home-page .header-inner > .site-common-nav li + li::before { content: none; }
+  .home-page .header-inner > .site-common-nav a { padding-block: .75rem; }
 }
