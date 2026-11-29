@@ -1,6 +1,7 @@
 """Read the official deployment and verify a response against its Git blob."""
 
 import json
+import os
 import re
 import subprocess
 
@@ -15,7 +16,11 @@ XML_MIME = {"application/xml", "text/xml"}
 
 
 def github_json(path):
-    status, _, body = request(REPO_API + path, headers=HEADERS)
+    headers = dict(HEADERS)
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = "Bearer " + token
+    status, _, body = request(REPO_API + path, headers=headers)
     if status != 200:
         raise ValueError(f"GitHub API HTTP {status}")
     return json.loads(body)
