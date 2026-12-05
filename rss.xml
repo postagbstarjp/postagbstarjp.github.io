@@ -8,6 +8,14 @@
     <atom:link href="https://postagbstarjp.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>2026年12月5日号</title>
+      <link>https://postagbstarjp.github.io/astronomy-news/2026/2026-12-05/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/astronomy-news/2026/2026-12-05/</guid>
+      <description>ガイアの第4次データ公開をはじめ、極端な軌道を持つ中性子星の連星、星間空間による電波の散乱、超新星残骸の長期観測などを取り上げます。</description>
+      <category>天文学ニュースウォッチ</category>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
       <title>巨大な星に包まれた伴星は、どこまで接近するのか</title>
       <link>https://postagbstarjp.github.io/paper-watch/agb-weakened-inspirals/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/agb-weakened-inspirals/</guid>
@@ -476,14 +484,6 @@
       <link>https://postagbstarjp.github.io/paper-watch/alma2040-evolved-stars/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/alma2040-evolved-stars/</guid>
       <description>Velilla-Prietoらは、星の表面と質量放出をより多くの天体で比較するため、将来のALMAに必要な能力を提案しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-20</dc:date>
-    </item>
-    <item>
-      <title>巨大な星を取り巻く、 思いがけない星周シェル</title>
-      <link>https://postagbstarjp.github.io/paper-watch/vx-sgr-circumstellar-shell/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/vx-sgr-circumstellar-shell/</guid>
-      <description>ShapiroはVX Sgrから約0.59 pc離れた弧を報告し、質量放出の履歴と、なお議論が続く星の正体を検討しています。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-10-20</dc:date>
     </item>
