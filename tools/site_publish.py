@@ -395,6 +395,14 @@ def ordered_articles(articles):
     return result
 
 
+def watch_summary(source, text):
+    pattern = r'(<p id="research-watch-summary">)[\s\S]*?(</p>)'
+    updated, count = re.subn(pattern, lambda match: match[1] + text + match[2], source)
+    if count != 1:
+        raise ValueError("Expected one Research Watch summary paragraph")
+    return updated
+
+
 def rss_link(channel):
     path, name, _ = FEEDS[channel]
     return f'<link rel="alternate" type="application/rss+xml" title="{escape(name)}（RSS）" href="{SITE + path}">'
@@ -689,6 +697,17 @@ def build(root, now, date_rows=None):
 
     candidates = [article for article in articles.values() if article.channel]
     ordered = ordered_articles(a for a in candidates if a.published is not None)
+    watch_articles = [article for article in candidates if article.channel == "/paper-watch/"]
+    watch_dates = [calendar_day(article.published) for article in watch_articles if article.published is not None]
+    latest_watch_date = max(watch_dates, default=None)
+    watch_total = f"全{len(watch_articles)}記事"
+    home_watch = watch_total + "。"
+    listing_watch = watch_total
+    if latest_watch_date is not None:
+        day = latest_watch_date
+        published = f'<time datetime="{day.isoformat()}">{day.year}年{day.month}月{day.day}日</time>'
+        home_watch = f"{published}に{watch_dates.count(day)}本を追加。{home_watch}"
+        listing_watch += f' · 更新 <time datetime="{day.isoformat()}">{day:%Y.%m.%d}</time>'
     for article in candidates:
         if article.published is None:
             print(f"Excluded from feeds and updates (no publication date): {article.page.path}", file=sys.stderr)
@@ -718,6 +737,9 @@ def build(root, now, date_rows=None):
             source = insert_block(source, "</head>", HEAD_MARKER, newline.join(additions))
         if path == "/":
             source = common_navigation(source, header=True)
+            source = watch_summary(source, home_watch)
+        elif path == "/paper-watch/":
+            source = watch_summary(source, listing_watch)
         outputs[source_path(path)] = common_navigation(source).encode("utf-8")
     return outputs
 
