@@ -193,3 +193,65 @@
 - 加工：画像自体は無改変。表示縮小のみ。原著図番号、全著者、©、出典、ライセンス、加工内容を図注に表示。
 - 取得元：https://arxiv.org/html/2611.05251v1/figures/p2_stokes_plane_3x2.png
   - 配置：`paper-watch/verifiable-astrophysics-agent-pipeline/images/stokes-plane.png`（2242 × 1318 px、338270 bytes）。SHA256：`2cfee078ce527223bc30298575f2a842e091525cabeca6dfa6ff34aea6f2716a`。
+
+## 2026年12月5日公開の8記事
+
+### lmc-oxygen-rich-miras
+
+[星の明るさの変化からたどる、赤色巨星の進化](./lmc-oxygen-rich-miras/)。[Do T. Hoai, Pham T. Nhung, Pierre Darriulat（2026）、arXiv:2611.40404v1](https://arxiv.org/abs/2611.40404v1)。
+
+- **原著図4** — [原著 v1・PDF p.7](https://arxiv.org/pdf/2611.40404v1#page=7)。著者によるOGLE測光の解析・作図。データ出典はOGLE（Soszyński et al. 2009）。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](lmc-oxygen-rich-miras/images/figure-4.webp)（1720 × 691 px、SHA-256 `d94e06e4b5d05d52603c5239ab1182cef1b9800fdddf2d614be6d2b729d02a7a`）。
+- **原著図8** — [原著 v1・PDF p.10](https://arxiv.org/pdf/2611.40404v1#page=10)。著者がOGLEデータから集計・作図。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](lmc-oxygen-rich-miras/images/figure-8.webp)（1720 × 678 px、SHA-256 `70cc5d47216f0b73f7b5a8dd5475c90b5efc70a79518db1242d0ed6e9ce66f8f`）。
+- **原著図9** — [原著 v1・PDF p.11](https://arxiv.org/pdf/2611.40404v1#page=11)。著者がOGLEデータから集計・作図。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](lmc-oxygen-rich-miras/images/figure-9.webp)（1720 × 581 px、SHA-256 `fb4c3d0696bf637b0af41ab24c6191d4b16c4750ed89c1f11da6c38cdbc30804`）。
+
+### agb-weakened-inspirals
+
+[巨大な星に包まれた伴星は、どこまで接近するのか](./agb-weakened-inspirals/)。[J. Nibbs, Orsola De Marco, Lionel Siess, Miguel Gonzalez-Bolivar, Ryosuke Hirai, Daniel J. Price（2026）、arXiv:2611.37022v1](https://arxiv.org/abs/2611.37022v1)。
+
+- **原著図5** — [原著 v1・PDF p.7](https://arxiv.org/pdf/2611.37022v1#page=7)。著者のPHANTOM計算の作図。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](agb-weakened-inspirals/images/figure-5.webp)（1901 × 1927 px、SHA-256 `b7fb4d7c89e44d4714a37a79021deca05ee4be3a710bb58c5865f9da10f91b86`）。
+- **原著図4** — [原著 v1・PDF p.6](https://arxiv.org/pdf/2611.37022v1#page=6)。著者のPHANTOM計算の作図。原キャプションは150Mを列挙していないが画像の行ラベルと表1–2で照合。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](agb-weakened-inspirals/images/figure-4.webp)（2319 × 2565 px、SHA-256 `eea71cb1f683b395dc7aa8d8b94581826745c14c00317483eade477d415e207d`）。
+
+### e3-short-period-post-agb-binary
+
+[34日で回る、球状星団の老いた連星](./e3-short-period-post-agb-binary/)。[Ricardo Salinas, Carolina Salgado, Nicolás Rodríguez-Segovia, Catalina Sáez-Carvajal, Venu Kalari, Márcio Catelan, Stefan Kimeswenger, Frédéric Marcadon, Piotr Wielgórski, Ana Escorza（2026）、arXiv:2611.37897v1](https://arxiv.org/abs/2611.37897v1)。
+
+- **独自補助図** — [原著 v1・PDF p.5](https://arxiv.org/pdf/2611.37897v1#page=5)。付録表A.1のジェミニGMOS観測値16点だけを使用。観測日を初回からの経過日数へ換算し、観測順の散布図を新規作図。 数値から新規作図。 [掲載ファイル](e3-short-period-post-agb-binary/images/figure-original.webp)（1450 × 790 px、SHA-256 `ab994ee061b9f588fe2734639717b3d56461a0bb0f3ea2f4b088c647646b0be8`）。
+
+原著v1の版表示は[arXivへの非独占配布許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html)。掲載画像は承認済みの独自補助図です。
+
+### hd59509-post-agb-heating
+
+[十年あまりで表面温度が上昇した星](./hd59509-post-agb-heating/)。[Sh. T. Nurmakhametova, N. L. Vaidman, A. S. Miroshnichenko, S. Danford, S. V. Zharikov, V. G. Klochkova, N. Manset, I. V. Reva, Ch. T. Omarov, A. V. Kusakin, N. L. Wasserberg, S. A. Khokhlov, A. T. Agishev, A. A. Khokhlov（2026）、arXiv:2612.05717v1](https://arxiv.org/abs/2612.05717v1)。
+
+- **原著図7** — [原著 v1・PDF p.14](https://arxiv.org/pdf/2612.05717v1#page=14)。著者による温度推定とMiller Bertolami（2016）の進化計算の比較作図（図7、§4.9）。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](hd59509-post-agb-heating/images/figure-7.webp)（1082 × 1130 px、SHA-256 `f31fd6c7fe65a4d3827c15a45c2e378fa0dd8957a39a5691f5fc75091e497c69`）。
+- **原著図5** — [原著 v1・PDF p.13](https://arxiv.org/pdf/2612.05717v1#page=13)。著者による各観測系列の集計・作図。Hipparcos、TShAO、ASAS-3、APASS、KWS、ASAS-SN、WISE/NEOWISEの出典は原著§2・図5を参照。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](hd59509-post-agb-heating/images/figure-5.webp)（2235 × 1187 px、SHA-256 `b958d52c33ded7fb07838aa2bac3d36904c9414f9f8b81436cdf95ae4c0b4e7c`）。
+
+### gaia-dr4-long-period-variables
+
+[444万の変光星候補から探る赤色巨星の動き](./gaia-dr4-long-period-variables/)。[N. Mowlavi, M. Trabucchi, T. Lebzelter, M. Audard, C. Chaudet, N. Chornay, B. Holl, G. Jevardat de Fombelle, K. Nienartowicz, L. Rimoldini, P. García-Lario, P. Gavras, D. W. Evans, M. Riello, L. Eyer（2026）、arXiv:2612.06074v1](https://arxiv.org/abs/2612.06074v1)。
+
+- **原著図7** — [原著 v1・PDF p.9](https://arxiv.org/pdf/2612.06074v1#page=9)。著者がGaia DR4（ESA/Gaia/DPAC）とOGLE-III・IVデータから作図。 PDF表紙に©ESO 2026。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](gaia-dr4-long-period-variables/images/figure-7.webp)（1131 × 1003 px、SHA-256 `124723b582c2baebbaba21b89be0593e7f005ad7b426c43978578f0e175f452f`）。
+- **原著図F.9** — [原著 v1・PDF p.23](https://arxiv.org/pdf/2612.06074v1#page=23)。著者によるDR4データの作図。DR3論文から選んだのは天体で、図自体はDR4データとモデル。データ提供ESA/Gaia/DPAC。 PDF表紙に©ESO 2026。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](gaia-dr4-long-period-variables/images/figure-f9.webp)（2345 × 2287 px、SHA-256 `4a276a9eeef348f70a590318440c9f2d93cb1f316e5bc15bff99766e8b17be19`）。
+
+### irc10420-yellow-hypergiant-wind
+
+[黄色極超巨星の風はどのように変化しているのか](./irc10420-yellow-hypergiant-wind/)。[A. S. Miroshnichenko, V. G. Klochkova, G. S. Zhuklevich, V. E. Panchuk（2026）、arXiv:2612.06065v1](https://arxiv.org/abs/2612.06065v1)。
+
+- **原著図2** — [原著 v1・PDF p.6](https://arxiv.org/pdf/2612.06065v1#page=6)。著者らのBTA/NES観測と過去の同チーム観測の比較作図。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](irc10420-yellow-hypergiant-wind/images/figure-2.webp)（2137 × 1263 px、SHA-256 `3602a3901f044b13a13d376bb66aaf719086347f7bf1a673d81871d6d5762f12`）。
+- **原著図3** — [原著 v1・PDF p.8](https://arxiv.org/pdf/2612.06065v1#page=8)。著者のBTA/NES観測作図。日付キーは原キャプションから日本語化。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](irc10420-yellow-hypergiant-wind/images/figure-3.webp)（1979 × 787 px、SHA-256 `8247aeb9756237146876563a14621b0690b5bf46c9c8650f37ef20dae2f164b3`）。
+- **原著図4** — [原著 v1・PDF p.8](https://arxiv.org/pdf/2612.06065v1#page=8)。著者のBTA/NES観測作図。日付キーは図3と共通。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](irc10420-yellow-hypergiant-wind/images/figure-4.webp)（1992 × 839 px、SHA-256 `690fe9d2d5a22a8fd7ef90a145a85684a6f62af6d87db913292e1e9ad87435c3`）。
+
+### carbon-stars-fluorine
+
+[炭素星に含まれるフッ素から、星の過去を探る](./carbon-stars-fluorine/)。[K. E. Brady, C. A. Pilachowski, Z. G. Maas（2026）、arXiv:2612.05003v1](https://arxiv.org/abs/2612.05003v1)。
+
+- **原著図2** — [原著 v1・PDF p.6](https://arxiv.org/pdf/2612.05003v1#page=6)。著者のIRTF/iSHELLスペクトルと合成計算による作図。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](carbon-stars-fluorine/images/figure-2.webp)（1095 × 831 px、SHA-256 `12ccf7d7cef3f35aaf2c364d9d6154a99cb182e7324d1c6bac58b2c01372b824`）。
+- **原著図3** — [原著 v1・PDF p.6](https://arxiv.org/pdf/2612.05003v1#page=6)。著者による作図。先行測定値はAbia et al.（2015, 2019）、予測値はFRUITY（原著図3・§IV）。既刊図の転載表示は見当たらない。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。PDFから図を切り出し、可逆WebPに変換。 [掲載ファイル](carbon-stars-fluorine/images/figure-3.webp)（1095 × 857 px、SHA-256 `627b82f22346edc6d4111a7b6144690eb271a496844c4a13370b132281c8d417`）。
+
+### red-giants-xray-rotation
+
+[赤色巨星はなぜX線を放射するのか](./red-giants-xray-rotation/)。[Cheyanne Shariat, Kareem El-Badry, Jim Fuller, Facundo Pérez Paolino, Antonio C. Rodriguez, Domani Sharkey（2026）、arXiv:2612.00141v1](https://arxiv.org/abs/2612.00141v1)。
+
+- **独自補助図** — [原著 v1・PDF p.11](https://arxiv.org/pdf/2612.00141v1#page=11)。表1（PDF p.11）の件数から新規作図。分類保留の2天体は図の3群の集計から除外しており、論文全体の検出は191件。 数値から新規作図。 [掲載ファイル](red-giants-xray-rotation/images/figure-original.webp)（1450 × 790 px、SHA-256 `24469375b88c58673606dd7065d85dd69f6fb4d63fd3122ecb7fc43dced5101a`）。 分類保留の2天体（うち1天体がX線で検出）を除いたため、3群の合計は4,105天体、190検出です。
+
+原著v1の版表示は[arXivへの非独占配布許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html)。掲載画像は承認済みの独自補助図です。
