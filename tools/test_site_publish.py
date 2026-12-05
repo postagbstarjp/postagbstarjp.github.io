@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import tempfile
 import unittest
+from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
 import site_publish as publish
@@ -26,7 +27,8 @@ class PublishingTests(unittest.TestCase):
         self.addCleanup(directory.cleanup)
         self.root = Path(directory.name)
         for path in CHANNELS[:-2]:
-            self.write_page(path)
+            body = '<p id="research-watch-summary">旧集計</p>' if path in {"/", "/paper-watch/"} else ""
+            self.write_page(path, body)
         self.register()
 
     def register(self, *pages):
@@ -191,6 +193,33 @@ class PublishingTests(unittest.TestCase):
         self.assertEqual(len(self.items(outputs)), 60)
         self.assertEqual(len(self.items(outputs, "paper-watch/rss.xml")), 50)
         self.assertEqual(len(self.schema(outputs, "/updates/")[2]["itemListElement"]), 61)
+
+    def test_research_watch_summary_counts_latest_day_and_check_detects_stale_home(self):
+        dated_pages = (
+            (WATCH, "2026-11-21"),
+            ("/paper-watch/latest-a/", "2026-11-28"),
+            ("/paper-watch/latest-b/", "2026-11-28T09:00:00+08:00"),
+        )
+        for path, day in dated_pages:
+            self.write_page(path, f'<p class="article-date">記事公開：<time datetime="{day}">公開日</time></p>')
+        self.write_page(FIRST, '<p class="thoughts-meta"><time datetime="2026-11-29">公開日</time></p>')
+        self.register(*(path for path, _ in dated_pages), FIRST)
+
+        outputs = self.build()
+        home = Path("index.html")
+        self.assertIn('<time datetime="2026-11-28">2026年11月28日</time>に2本を追加。全3記事。',
+                      outputs[home].decode())
+        self.assertIn('全3記事 · 更新 <time datetime="2026-11-28">2026.11.28</time>',
+                      outputs[Path("paper-watch/index.html")].decode())
+        for path, content in outputs.items():
+            publish.write_generated(self.root / path, content)
+        stale = outputs[home].decode().replace("に2本を追加。全3記事。", "に1本を追加。全2記事。")
+        (self.root / home).write_bytes(stale.encode())
+        errors = io.StringIO()
+        with (patch.object(publish, "ROOT", self.root), patch.object(publish, "check_html_coverage"),
+              patch.object(publish.sys, "argv", ["site_publish.py", "check"]), contextlib.redirect_stderr(errors)):
+            self.assertEqual(publish.main(), 1)
+        self.assertEqual(errors.getvalue(), "Stale generated files:\nindex.html\n")
 
 
 if __name__ == "__main__":
