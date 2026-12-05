@@ -358,3 +358,53 @@ CC BY-NC-SA 4.0の図は、広告枠、課金、紹介料付きリンク、製�
 - **採用・原著図1** [sn2025kzr-polarization-track.png](./sn2025kzr-polarization-geometry/images/sn2025kzr-polarization-track.png)。Xudong Wenほか（2026）。[図とキャプション](https://arxiv.org/html/2611.33657v1#S2.F1)・[取得元](https://arxiv.org/src/2611.33657v1)・[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。TeXソース内の図PDFを長辺2400 pxのPNGに変換（2400 × 2120 px）。配置は観測された偏光の時間変化の段落の後。 Dの4.9日と10.9日のVバンド測定値は de Wet ほか（2026）の観測。
 - **採用・原著図4** [sn2025kzr-polarization-model.png](./sn2025kzr-polarization-geometry/images/sn2025kzr-polarization-model.png)。Xudong Wenほか（2026）。[図とキャプション](https://arxiv.org/html/2611.33657v1#S4.F4)・[取得元](https://arxiv.org/src/2611.33657v1)・[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。TeXソース内の図PDFを長辺2400 pxのPNGに変換（2291 × 2400 px）。配置は形状モデルと解釈の段落の後。 Cの4.9日と10.9日の測定値は de Wet ほか（2026）の観測。
 - 図版権利・選定記録。 arXiv v1のCC BY-NC-SA 4.0を、この非営利の研究解説ページに掲載する図にも表示しています。既報の測定値は著者らが再作図した図中の点で、先行論文の図画像の転載ではありません。
+
+## 2026年12月5日公開の8記事
+
+### lmc-oxygen-rich-miras
+
+- [掲載記事](./lmc-oxygen-rich-miras/)。Do T. Hoai, Pham T. Nhung, Pierre Darriulat (2026), *Oxygen-rich Mira variables in the Large Magellanic Cloud*.
+- 使用版 [arXiv:2611.40404v1](https://arxiv.org/abs/2611.40404v1) · [PDF](https://arxiv.org/pdf/2611.40404v1)。arXivプレプリント · 掲載状況未確認。
+- 図版の根拠は[図版権利記録](figure-rights.md#lmc-oxygen-rich-miras)を参照。
+
+### agb-weakened-inspirals
+
+- [掲載記事](./agb-weakened-inspirals/)。J. Nibbs, Orsola De Marco, Lionel Siess, Miguel Gonzalez-Bolivar, Ryosuke Hirai, Daniel J. Price (2026), *Weakened Inspirals --- II: High Mass Ratio Common Envelope Interactions in AGB Stars*.
+- 使用版 [arXiv:2611.37022v1](https://arxiv.org/abs/2611.37022v1) · [PDF](https://arxiv.org/pdf/2611.37022v1)。arXivプレプリント · 掲載状況未確認。
+- 図版の根拠は[図版権利記録](figure-rights.md#agb-weakened-inspirals)を参照。
+
+### e3-short-period-post-agb-binary
+
+- [掲載記事](./e3-short-period-post-agb-binary/)。Ricardo Salinas, Carolina Salgado, Nicolás Rodríguez-Segovia, Catalina Sáez-Carvajal, Venu Kalari, Márcio Catelan, Stefan Kimeswenger, Frédéric Marcadon, Piotr Wielgórski, Ana Escorza (2026), *The tightest binary post-AGB star*.
+- 使用版 [arXiv:2611.37897v1](https://arxiv.org/abs/2611.37897v1) · [PDF](https://arxiv.org/pdf/2611.37897v1)。A&A Letters掲載受理（arXiv著者コメント）。
+- 図版の根拠は[図版権利記録](figure-rights.md#e3-short-period-post-agb-binary)を参照。
+
+### hd59509-post-agb-heating
+
+- [掲載記事](./hd59509-post-agb-heating/)。Sh. T. Nurmakhametova, N. L. Vaidman, A. S. Miroshnichenko, S. Danford, S. V. Zharikov, V. G. Klochkova, N. Manset, I. V. Reva, Ch. T. Omarov, A. V. Kusakin, N. L. Wasserberg, S. A. Khokhlov, A. T. Agishev, A. A. Khokhlov (2026), *Secular photospheric heating and long-term variability of the post-AGB candidate HD 59509*.
+- 使用版 [arXiv:2612.05717v1](https://arxiv.org/abs/2612.05717v1) · [PDF](https://arxiv.org/pdf/2612.05717v1)。arXivプレプリント。
+- 図版の根拠は[図版権利記録](figure-rights.md#hd59509-post-agb-heating)を参照。
+
+### gaia-dr4-long-period-variables
+
+- [掲載記事](./gaia-dr4-long-period-variables/)。N. Mowlavi, M. Trabucchi, T. Lebzelter, M. Audard, C. Chaudet, N. Chornay, B. Holl, G. Jevardat de Fombelle, K. Nienartowicz, L. Rimoldini, P. García-Lario, P. Gavras, D. W. Evans, M. Riello, L. Eyer (2026), *Gaia Data Release 4: The third Gaia catalogue of Long-Period Variable candidates*.
+- 使用版 [arXiv:2612.06074v1](https://arxiv.org/abs/2612.06074v1) · [PDF](https://arxiv.org/pdf/2612.06074v1)。A&AのGaia DR4特集号に掲載受理（arXiv著者コメント）。
+- 図版の根拠は[図版権利記録](figure-rights.md#gaia-dr4-long-period-variables)を参照。
+
+### irc10420-yellow-hypergiant-wind
+
+- [掲載記事](./irc10420-yellow-hypergiant-wind/)。A. S. Miroshnichenko, V. G. Klochkova, G. S. Zhuklevich, V. E. Panchuk (2026), *Instability of the optical spectrum of the yellow hypergiant V1302 Aql (IRC+10420) near the Yellow Void*.
+- 使用版 [arXiv:2612.06065v1](https://arxiv.org/abs/2612.06065v1) · [PDF](https://arxiv.org/pdf/2612.06065v1)。Galaxies掲載受理（arXiv著者コメント）。
+- 図版の根拠は[図版権利記録](figure-rights.md#irc10420-yellow-hypergiant-wind)を参照。
+
+### carbon-stars-fluorine
+
+- [掲載記事](./carbon-stars-fluorine/)。K. E. Brady, C. A. Pilachowski, Z. G. Maas (2026), *Fluorine Abundances in J-, N-, and R-Type Carbon Stars*.
+- 使用版 [arXiv:2612.05003v1](https://arxiv.org/abs/2612.05003v1) · [PDF](https://arxiv.org/pdf/2612.05003v1)。arXivプレプリント · 掲載状況未確認。
+- 図版の根拠は[図版権利記録](figure-rights.md#carbon-stars-fluorine)を参照。
+
+### red-giants-xray-rotation
+
+- [掲載記事](./red-giants-xray-rotation/)。Cheyanne Shariat, Kareem El-Badry, Jim Fuller, Facundo Pérez Paolino, Antonio C. Rodriguez, Domani Sharkey (2026), *Getting Active: An X-ray census of red giant stars*.
+- 使用版 [arXiv:2612.00141v1](https://arxiv.org/abs/2612.00141v1) · [PDF](https://arxiv.org/pdf/2612.00141v1)。PASP投稿中（arXiv著者コメント）。
+- 図版の根拠は[図版権利記録](figure-rights.md#red-giants-xray-rotation)を参照。

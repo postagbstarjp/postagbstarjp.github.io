@@ -7,6 +7,70 @@
     <language>ja</language>
     <atom:link href="https://postagbstarjp.github.io/paper-watch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>巨大な星に包まれた伴星は、どこまで接近するのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/agb-weakened-inspirals/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/agb-weakened-inspirals/</guid>
+      <description>共通外層の中で軌道が縮む過程を、星の構造とガスの状態方程式の違いに着目して調べた研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
+      <title>炭素星に含まれるフッ素から、星の過去を探る</title>
+      <link>https://postagbstarjp.github.io/paper-watch/carbon-stars-fluorine/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/carbon-stars-fluorine/</guid>
+      <description>赤外線でフッ化水素の吸収線を測り、炭素星の種類による化学組成の違いを調べた研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
+      <title>34日で回る、球状星団の老いた連星</title>
+      <link>https://postagbstarjp.github.io/paper-watch/e3-short-period-post-agb-binary/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/e3-short-period-post-agb-binary/</guid>
+      <description>球状星団E3で、軌道周期約34日のpost-AGB連星が分光観測によって確認されました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
+      <title>444万の変光星候補から探る赤色巨星の動き</title>
+      <link>https://postagbstarjp.github.io/paper-watch/gaia-dr4-long-period-variables/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/gaia-dr4-long-period-variables/</guid>
+      <description>Gaiaの長周期変光星候補カタログは、複数の変光周期と視線速度を組み合わせた研究に道を開きます。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
+      <title>十年あまりで表面温度が上昇した星</title>
+      <link>https://postagbstarjp.github.io/paper-watch/hd59509-post-agb-heating/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/hd59509-post-agb-heating/</guid>
+      <description>長期の分光観測と測光データから、post-AGB星候補HD 59509の温度上昇を調べた研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
+      <title>黄色極超巨星の風はどのように変化しているのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/irc10420-yellow-hypergiant-wind/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/irc10420-yellow-hypergiant-wind/</guid>
+      <description>黄色極超巨星IRC+10420の水素輝線などを長期観測し、星周ガスの変化を調べました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
+      <title>星の明るさの変化からたどる、赤色巨星の進化</title>
+      <link>https://postagbstarjp.github.io/paper-watch/lmc-oxygen-rich-miras/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/lmc-oxygen-rich-miras/</guid>
+      <description>OGLEの光度曲線を用いて、周期250～450日の酸素過剰型ミラ型変光星に見られる二つの系列を調べた研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
+      <title>赤色巨星はなぜX線を放射するのか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/red-giants-xray-rotation/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/red-giants-xray-rotation/</guid>
+      <description>X線観測と恒星の分光観測を組み合わせ、赤色巨星の磁気活動と自転、連星性との関係を調べた研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
       <title>DG Tauの円盤とジェットを、赤外線スペクトルで読み分ける</title>
       <link>https://postagbstarjp.github.io/paper-watch/dg-tau-jwst-disk-jets/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/dg-tau-jwst-disk-jets/</guid>
