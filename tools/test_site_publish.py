@@ -162,6 +162,7 @@ class PublishingTests(unittest.TestCase):
         after = file.read_bytes().decode()
         self.assertEqual(after.count('type="application/ld+json"'), 1)
         clean = publish.without_block(publish.without_block(after, publish.HEAD_MARKER), publish.FOOTER_MARKER)
+        clean = publish.without_block(clean, publish.ANALYTICS_MARKER)
         self.assertEqual(clean.encode(), before)
 
     def test_shared_navigation_is_generated_in_the_header_and_footers(self):
@@ -174,7 +175,9 @@ class PublishingTests(unittest.TestCase):
             with self.subTest(url=url):
                 html = outputs[publish.source_path(url)].decode()
                 foot = html.split('<footer class="site-footer">')[1].split("</footer>")[0]
-                self.assertEqual(re.findall(r'<li><a href="([^"]+)">', foot), links)
+                self.assertEqual(re.findall(r'<li><a href="([^"]+)">', foot), links + ["/privacy/"])
+                self.assertEqual(foot.count('id="analytics-settings" hidden'), 1)
+                self.assertEqual(html.split("</head>")[0].count('src="/analytics-consent.js" defer'), 1)
                 self.assertEqual(html.count('class="site-common-nav"'), 2 if url == "/" else 1)
                 if url == "/":
                     self.assertNotIn("旧リンク群", html)

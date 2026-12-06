@@ -43,6 +43,7 @@ SITE_ZONE = timezone(timedelta(hours=8))
 HEAD_MARKER = "site-publish head"
 HOME_MARKER = "site-publish links"
 FOOTER_MARKER = "site-publish footer navigation"
+ANALYTICS_MARKER = "site-publish analytics"
 BEACON = "https://static.cloudflareinsights.com/beacon.min.js"
 
 for prefix, uri in (("atom", ATOM), ("dc", DC), ("dcterms", DCTERMS)):
@@ -239,16 +240,27 @@ def common_navigation(source, *, header=False):
     if len(anchors) != 1:
         raise ValueError(f"Expected one navigation insertion point for {marker}")
     newline = "\r\n" if "\r\n" in source else "\n"
+    privacy_links = () if header else (
+        '    <li><a href="/privacy/">プライバシーポリシー</a></li>',
+        '    <li id="analytics-settings" hidden><button type="button">アクセス解析の設定</button></li>',
+    )
     markup = newline.join((
         f'<nav class="site-common-nav" aria-label="{label}">',
         "  <ul>",
         '    <li><a href="/updates/">新着記事</a></li>',
         '    <li><a href="/rss.xml">RSSで購読</a></li>',
         '    <li><a href="/archive/">サイト総目録</a></li>',
+        *privacy_links,
         "  </ul>",
         "</nav>",
     ))
     return insert_block(source, anchors[0], marker, indent + markup.replace(newline, newline + indent), after=True)
+
+
+def analytics_head(source):
+    source = without_block(source, ANALYTICS_MARKER)
+    return insert_block(source, "</head>", ANALYTICS_MARKER,
+                        '  <script src="/analytics-consent.js" defer></script>')
 
 
 def read_page(root, path):
@@ -570,7 +582,7 @@ def updates_html(articles, beacon):
 
 
 def archive_section(path):
-    if path in {"/", UPDATES, ARCHIVE}:
+    if path in {"/", UPDATES, ARCHIVE, "/privacy/"}:
         return "サイト案内"
     if path == "/research/research-program/":
         return "研究計画"
@@ -717,8 +729,8 @@ def build(root, now, date_rows=None):
         entries = ordered if channel == UPDATES else [a for a in ordered if a.channel == channel]
         outputs[Path(path.lstrip("/"))] = rss(channel, entries, pages.get(channel))
     beacon = pages["/"].beacons[0]
-    outputs[source_path(UPDATES)] = common_navigation(updates_html(ordered, beacon)).encode("utf-8")
-    outputs[source_path(ARCHIVE)] = common_navigation(archive_html(paths, pages, beacon)).encode("utf-8")
+    outputs[source_path(UPDATES)] = analytics_head(common_navigation(updates_html(ordered, beacon))).encode("utf-8")
+    outputs[source_path(ARCHIVE)] = analytics_head(common_navigation(archive_html(paths, pages, beacon))).encode("utf-8")
     for path, page in pages.items():
         additions = []
         if not page.structured:
@@ -740,7 +752,7 @@ def build(root, now, date_rows=None):
             source = watch_summary(source, home_watch)
         elif path == "/paper-watch/":
             source = watch_summary(source, listing_watch)
-        outputs[source_path(path)] = common_navigation(source).encode("utf-8")
+        outputs[source_path(path)] = analytics_head(common_navigation(source)).encode("utf-8")
     return outputs
 
 
