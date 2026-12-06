@@ -177,7 +177,7 @@ class PublishingTests(unittest.TestCase):
                 foot = html.split('<footer class="site-footer">')[1].split("</footer>")[0]
                 self.assertEqual(re.findall(r'<li><a href="([^"]+)">', foot), links + ["/privacy/"])
                 self.assertEqual(foot.count('id="analytics-settings" hidden'), 1)
-                self.assertEqual(html.split("</head>")[0].count('src="/analytics-consent.js" defer'), 1)
+                self.assertEqual(html.split("</head>")[0].count('src="/analytics-consent.js?v=20261206.2" defer'), 1)
                 self.assertEqual(html.count('class="site-common-nav"'), 2 if url == "/" else 1)
                 if url == "/":
                     self.assertNotIn("旧リンク群", html)
