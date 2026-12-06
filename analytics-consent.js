@@ -3,7 +3,7 @@
 
   const settings = document.querySelector("#analytics-settings");
   const main = document.querySelector("main");
-  if (!settings || !main || document.getElementById("analytics-consent")) return;
+  if (!settings || !main || document.getElementById("analytics-consent-panel")) return;
 
   const storageKey = "site-analytics-consent-v1";
   const choiceLifetime = 180 * 24 * 60 * 60 * 1000;
@@ -19,20 +19,22 @@
   };
 
   let tagRequested = false;
+  let stylesReady = false;
   let expiryTimer;
   let opener;
 
   const panel = document.createElement("aside");
-  panel.id = "analytics-consent";
+  panel.id = "analytics-consent-panel";
+  panel.className = "analytics-consent-banner";
   panel.setAttribute("aria-labelledby", "analytics-consent-title");
   panel.innerHTML = `
-    <div class="analytics-copy">
+    <div class="analytics-consent-copy">
       <h2 id="analytics-consent-title" tabindex="-1">Google Analyticsによるアクセス解析</h2>
       <p>今後の研究紹介や情報発信の参考とするため、Google Analyticsによるアクセス解析にご協力いただければ幸いです。</p>
-      <p class="analytics-status" role="status"></p>
+      <p class="analytics-consent-status" role="status"></p>
     </div>
-    <div class="analytics-actions">
-      <div class="analytics-choices">
+    <div class="analytics-consent-actions">
+      <div class="analytics-consent-choices">
         <button type="button" data-choice="granted">許可する</button>
         <button type="button" data-choice="denied">許可しない</button>
       </div>
@@ -40,12 +42,11 @@
       <button type="button" data-close hidden>閉じる</button>
     </div>`;
   panel.hidden = true;
-  main.before(panel);
-  settings.hidden = false;
+  document.body.append(panel);
 
   const settingsButton = settings.querySelector("button");
   const heading = panel.querySelector("h2");
-  const status = panel.querySelector(".analytics-status");
+  const status = panel.querySelector(".analytics-consent-status");
   const closeButton = panel.querySelector("[data-close]");
 
   function updateScrollClearance() {
@@ -113,6 +114,7 @@
   }
 
   function reconcile() {
+    if (!stylesReady) return;
     const saved = readChoice();
     clearTimeout(expiryTimer);
     if (saved) {
@@ -189,5 +191,16 @@
     if (event.key === storageKey || event.key === null) reconcile();
   });
   window.addEventListener("pageshow", reconcile);
-  reconcile();
+
+  // A stale or unavailable stylesheet must never expose an unstyled notice.
+  const stylesheet = document.createElement("link");
+  stylesheet.rel = "stylesheet";
+  stylesheet.href = "/analytics-consent.css?v=20261206.2";
+  stylesheet.addEventListener("load", () => {
+    if (getComputedStyle(panel).position !== "fixed") return;
+    stylesReady = true;
+    settings.hidden = false;
+    reconcile();
+  }, { once: true });
+  document.head.append(stylesheet);
 })();

@@ -260,7 +260,7 @@ def common_navigation(source, *, header=False):
 def analytics_head(source):
     source = without_block(source, ANALYTICS_MARKER)
     return insert_block(source, "</head>", ANALYTICS_MARKER,
-                        '  <script src="/analytics-consent.js" defer></script>')
+                        '  <script src="/analytics-consent.js?v=20261206.2" defer></script>')
 
 
 def read_page(root, path):
