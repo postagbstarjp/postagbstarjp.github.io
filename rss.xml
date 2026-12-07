@@ -8,6 +8,14 @@
     <atom:link href="https://postagbstarjp.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>歯医者さんの腕と、その後の人生</title>
+      <link>https://postagbstarjp.github.io/thoughts/dental-care-life/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/dental-care-life/</guid>
+      <description>歯科技工士と歯科衛生士が主人公の映画『笑顔の向こうに』をきっかけに、歯の健康と老後の生活、信頼できる歯科医師に出会うことの意味を考えます。</description>
+      <category>映画評論</category>
+      <dc:date>2026-12-07</dc:date>
+    </item>
+    <item>
       <title>2026年12月5日号</title>
       <link>https://postagbstarjp.github.io/astronomy-news/2026/2026-12-05/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/astronomy-news/2026/2026-12-05/</guid>
@@ -478,14 +486,6 @@
       <description>Bhattacharjeeらは、衝撃波に支えられた巨大星の大気をモデル化し、ロッシュローブを満たす前の質量移動を予測しています。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-10-24</dc:date>
-    </item>
-    <item>
-      <title>次世代ALMAは、 星の質量放出をどこまで見せてくれるのか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/alma2040-evolved-stars/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/alma2040-evolved-stars/</guid>
-      <description>Velilla-Prietoらは、星の表面と質量放出をより多くの天体で比較するため、将来のALMAに必要な能力を提案しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-20</dc:date>
     </item>
   </channel>
 </rss>
