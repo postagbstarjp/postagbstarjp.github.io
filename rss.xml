@@ -24,10 +24,34 @@
       <dc:date>2026-12-12</dc:date>
     </item>
     <item>
+      <title>銀河NGC 1365の高密度分子ガスと星形成</title>
+      <link>https://postagbstarjp.github.io/paper-watch/ngc1365-dense-gas-chemistry/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/ngc1365-dense-gas-chemistry/</guid>
+      <description>ALMAの分子線観測により、銀河NGC 1365の高密度ガスの割合や星形成効率を空間的に調べた研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
+      <title>光と電波で測るパルサー連星の二つの質量</title>
+      <link>https://postagbstarjp.github.io/paper-watch/psr-b1259-gaia-vlbi-masses/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/psr-b1259-gaia-vlbi-masses/</guid>
+      <description>電波干渉計とGaia DR4で連星の二つの構成星の運動を測り、それぞれの質量と軌道を推定した研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
       <title>パルサーの電波で調べる星間OH分子の吸収線</title>
       <link>https://postagbstarjp.github.io/paper-watch/pulsar-oh-pencil-beam/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/pulsar-oh-pencil-beam/</guid>
       <description>パルサーPSR J1644−4559の電波を利用し、星間OH分子の吸収線の速度構造と励起状態を調べた研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
+      <title>脈動する星の非対称な変光曲線を少ないパラメータで表す</title>
+      <link>https://postagbstarjp.github.io/paper-watch/pulsation-phase-warping/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/pulsation-phase-warping/</guid>
+      <description>セファイドの光度曲線と視線速度曲線を、位相の変換を取り入れたフーリエ級数で近似する方法を提案した研究です。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-12-12</dc:date>
     </item>
@@ -460,30 +484,6 @@
       <link>https://postagbstarjp.github.io/paper-watch/irc10216-silicon-carbon-chains/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/irc10216-silicon-carbon-chains/</guid>
       <description>Millarは炭素星IRC+10216の化学反応網を計算し、観測済みの分子と未検出の長い鎖を比較しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-30</dc:date>
-    </item>
-    <item>
-      <title>赤色巨星の脈動から、銀河の昔をたどる</title>
-      <link>https://postagbstarjp.github.io/paper-watch/lmc-agb-star-formation-history/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/lmc-agb-star-formation-history/</guid>
-      <description>SchultheisらはAGB星の脈動と化学組成を使い、大マゼラン雲の星形成史を二つの年齢較正で調べています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-30</dc:date>
-    </item>
-    <item>
-      <title>7万個の赤色巨星が語る、星の晩年</title>
-      <link>https://postagbstarjp.github.io/paper-watch/oxygen-rich-agb-star-catalog/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/oxygen-rich-agb-star-catalog/</guid>
-      <description>Suhは銀河系と大マゼラン雲の酸素過剰AGB星を比較し、銀河系の70,877天体を収めたカタログを提示しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-30</dc:date>
-    </item>
-    <item>
-      <title>星の鼓動は、メーザーをどう変えるのか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/variable-star-molecular-masers/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/variable-star-molecular-masers/</guid>
-      <description>Rudnitskijの2002年の論文は、水メーザーの変動と衝撃波の関係を論じています。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-10-30</dc:date>
     </item>

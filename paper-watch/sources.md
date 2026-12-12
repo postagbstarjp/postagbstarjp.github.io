@@ -416,5 +416,20 @@ CC BY-NC-SA 4.0の図は、広告枠、課金、紹介料付きリンク、製�
 
 ### hd56159-long-secondary-period
 
-- [掲載記事](./hd56159-long-secondary-period/)。Piotr A. Kołaczek-Szymański, Patryk Iwanek, Dorota M. Skowron, Igor Soszyński, Grzegorz Pojmański, Lukasz Wyrzykowski (2026), *The Long Secondary Period in HD 56159 Cannot Be Caused by an Orbiting Companion*. The Astrophysical Journalに投稿中（arXiv v1の記載）。[arXiv:2612.15654v1](https://arxiv.org/abs/2612.15654v1)。
+- [掲載記事](./hd56159-long-secondary-period/)。Piotr A. Kołaczek-Szymański, Patryk Iwanek, Dorota M. Skowron, Igor Soszyński, Grzegorz Pojmański, Łukasz Wyrzykowski (2026), *The Long Secondary Period in HD 56159 Cannot Be Caused by an Orbiting Companion*. The Astrophysical Journalに投稿中（arXiv v1の記載）。[arXiv:2612.15654v1](https://arxiv.org/abs/2612.15654v1)。
 - [使用版 PDF](https://arxiv.org/pdf/2612.15654v1) · [図版の権利確認記録](figure-rights.md#hd56159-long-secondary-period)。
+
+### psr-b1259-gaia-vlbi-masses
+
+- [掲載記事](./psr-b1259-gaia-vlbi-masses/)。Yingjie Li, Xianjin Shen, Zehao Lin, Dejian Liu, Kangteng Chang, Jingjing Li, Yao Huang, Xiuhui Chen, Ye Xu (2026), *Geometric Determination of Both Component Masses and Orbital Elements in PSR B1259-63/LS 2883*. arXivプレプリント（出版社版の掲載状況未確認）。[arXiv:2612.15999v1](https://arxiv.org/abs/2612.15999v1)。
+- [使用版 PDF](https://arxiv.org/pdf/2612.15999v1) · [図版の権利確認記録](figure-rights.md#psr-b1259-gaia-vlbi-masses)。
+
+### pulsation-phase-warping
+
+- [掲載記事](./pulsation-phase-warping/)。Bogumił Pilecki, Jorge Federico González (2026), *Phase Warping: An Efficient Method for Fitting Pulsation Light and Radial Velocity Curves. Application to Classical Cepheids*. The Astrophysical Journal Lettersに投稿中（arXiv v1の記載）。[arXiv:2612.12077v1](https://arxiv.org/abs/2612.12077v1)。
+- [使用版 PDF](https://arxiv.org/pdf/2612.12077v1) · [図版の権利確認記録](figure-rights.md#pulsation-phase-warping)。
+
+### ngc1365-dense-gas-chemistry
+
+- [掲載記事](./ngc1365-dense-gas-chemistry/)。Blake Ledger, Vreda Kensy, Sara L. Ellison, Christine D. Wilson, Sophia Stuber, Mallory Thorp, Toshiki Saito, Ashley Bemis, Osvald Klimi (2026), *ALMA reveals 200 pc-scale variations in the dense gas fraction and dense gas star formation efficiency in NGC 1365*. The Open Journal of Astrophysicsに投稿中（arXiv v1の記載）。[arXiv:2612.08307v1](https://arxiv.org/abs/2612.08307v1)。
+- [使用版 PDF](https://arxiv.org/pdf/2612.08307v1) · [図版の権利確認記録](figure-rights.md#ngc1365-dense-gas-chemistry)。
