@@ -16,10 +16,26 @@
       <dc:date>2026-12-12</dc:date>
     </item>
     <item>
+      <title>磁場が加速する粒子は、原始惑星系円盤の化学を変えるか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/disk-reconnection-chemistry/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/disk-reconnection-chemistry/</guid>
+      <description>磁気リコネクションで加速された粒子が原始惑星系円盤の化学反応と赤外線スペクトルに及ぼす影響を計算した研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
       <title>赤色巨星HD 56159の302日の変光周期と伴星の軌道</title>
       <link>https://postagbstarjp.github.io/paper-watch/hd56159-long-secondary-period/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/hd56159-long-secondary-period/</guid>
       <description>HD 56159の長二次周期とGaia DR4から求めた伴星の公転周期を比較し、伴星による変光の説明を検討した研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
+      <title>銀河系の外側で厚くなる分子雲の円盤</title>
+      <link>https://postagbstarjp.github.io/paper-watch/milky-way-molecular-disk-flaring/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/milky-way-molecular-disk-flaring/</guid>
+      <description>一酸化炭素の大規模電波サーベイに基づき、天の川銀河の分子雲の分布の厚みと雲の運動を調べた研究です。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-12-12</dc:date>
     </item>
@@ -468,22 +484,6 @@
       <link>https://postagbstarjp.github.io/paper-watch/dust-electron-capture-supernovae/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/dust-electron-capture-supernovae/</guid>
       <description>Takeichiらは爆発の光とダストの相互作用を計算し、赤い突発天体の明るさと色を同時に説明できるか検討しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-30</dc:date>
-    </item>
-    <item>
-      <title>銀河中心の位置を、30年間測り続ける</title>
-      <link>https://postagbstarjp.github.io/paper-watch/galactic-center-sio-reference-frame/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/galactic-center-sio-reference-frame/</guid>
-      <description>Darlingらは銀河中心の15個のSiOメーザー星の30年の観測を統合し、位置の基準とその限界を調べています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-30</dc:date>
-    </item>
-    <item>
-      <title>星のまわりで、分子の鎖はどこまで長くなるのか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/irc10216-silicon-carbon-chains/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/irc10216-silicon-carbon-chains/</guid>
-      <description>Millarは炭素星IRC+10216の化学反応網を計算し、観測済みの分子と未検出の長い鎖を比較しています。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-10-30</dc:date>
     </item>
