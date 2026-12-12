@@ -8,6 +8,14 @@
     <atom:link href="https://postagbstarjp.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>2026年12月12日号</title>
+      <link>https://postagbstarjp.github.io/astronomy-news/2026/2026-12-12/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/astronomy-news/2026/2026-12-12/</guid>
+      <description>銀河円盤の巨大な空洞や電波バブル、小惑星の試料採取と分析、ローマン宇宙望遠鏡の初画像などを取り上げます。</description>
+      <category>天文学ニュースウォッチ</category>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
       <title>AI時代、優秀な研究者は年間何本の論文を書くのか</title>
       <link>https://postagbstarjp.github.io/thoughts/ai-research-productivity/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/ai-research-productivity/</guid>
@@ -476,22 +484,6 @@
       <link>https://postagbstarjp.github.io/paper-watch/krome-x-astrochemistry/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/krome-x-astrochemistry/</guid>
       <description>Lupiらは化学計算ライブラリKROME-Xを提案し、精度と速度を検証しています。高速化の幅は計算条件に依存します。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-24</dc:date>
-    </item>
-    <item>
-      <title>AIは、宇宙にまだ見つかっていない分子を探せるか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/neural-astrochemistry-tmc1/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/neural-astrochemistry-tmc1/</guid>
-      <description>Vargasらは、TMC-1の既知分子から構造と柱密度の関係を学習し、未検出分子の探索候補を提示しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-24</dc:date>
-    </item>
-    <item>
-      <title>酸素に富む星雲で、炭素の分子はどこから生まれるのか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/ngc6302-pah-formation/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/ngc6302-pah-formation/</guid>
-      <description>ClarkらはJWSTでNGC 6302のPAH放射を比較し、場所による違いから分子の状態と形成過程を議論しています。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-10-24</dc:date>
     </item>
