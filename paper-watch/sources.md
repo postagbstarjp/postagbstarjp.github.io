@@ -433,3 +433,13 @@ CC BY-NC-SA 4.0の図は、広告枠、課金、紹介料付きリンク、製�
 
 - [掲載記事](./ngc1365-dense-gas-chemistry/)。Blake Ledger, Vreda Kensy, Sara L. Ellison, Christine D. Wilson, Sophia Stuber, Mallory Thorp, Toshiki Saito, Ashley Bemis, Osvald Klimi (2026), *ALMA reveals 200 pc-scale variations in the dense gas fraction and dense gas star formation efficiency in NGC 1365*. The Open Journal of Astrophysicsに投稿中（arXiv v1の記載）。[arXiv:2612.08307v1](https://arxiv.org/abs/2612.08307v1)。
 - [使用版 PDF](https://arxiv.org/pdf/2612.08307v1) · [図版の権利確認記録](figure-rights.md#ngc1365-dense-gas-chemistry)。
+
+### disk-reconnection-chemistry
+
+- [掲載記事](./disk-reconnection-chemistry/)。Valentin Brunn, Christian Rab, Daniele Galli, Marco Padovani, Alexandre Marcowith (2026), *Energetic particles accelerated via turbulent magnetic reconnection in protoplanetary discs -- II. Feedback on chemistry and observables*. Astronomy & Astrophysicsの関連DOIの記載あり（確認した本文はarXiv v1）。[arXiv v1](https://arxiv.org/abs/2612.13288v1) · [DOI](https://doi.org/10.1051/0004-6361/202661410)。
+- [使用版 PDF](https://arxiv.org/pdf/2612.13288v1) · [図版の権利確認記録](figure-rights.md#disk-reconnection-chemistry)。
+
+### milky-way-molecular-disk-flaring
+
+- [掲載記事](./milky-way-molecular-disk-flaring/)。Yan Sun, Xin Liu, Xin Zhou, Yang Su, Shaobo Zhang, Ji Yang, Xuepeng Chen, Qing-Zeng Yan, Shiyu Zhang, Xiangyu Ou, Ruiqi Dong, Yuan Li (2026), *The Flaring Molecular Cloud Disk of the Milky Way and Its Cloud-Motion Support: Insights from the MWISP Survey*. The Astrophysical Journal Letters 1013, L29（2026年12月11日オンライン刊行）。[出版社版](https://iopscience.iop.org/article/10.3847/2041-8213/aec43b)。
+- [使用版 PDF](https://iopscience.iop.org/article/10.3847/2041-8213/aec43b/pdf) · [図版の権利確認記録](figure-rights.md#milky-way-molecular-disk-flaring)。

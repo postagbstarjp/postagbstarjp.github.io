@@ -285,3 +285,15 @@
 [銀河NGC 1365の高密度分子ガスと星形成](./ngc1365-dense-gas-chemistry/)。Blake Ledger, Vreda Kensy, Sara L. Ellison, Christine D. Wilson, Sophia Stuber, Mallory Thorp, Toshiki Saito, Ashley Bemis, Osvald Klimi (2026), *ALMA reveals 200 pc-scale variations in the dense gas fraction and dense gas star formation efficiency in NGC 1365*. The Open Journal of Astrophysicsに投稿中（arXiv v1の記載）。[arXiv:2612.08307v1](https://arxiv.org/abs/2612.08307v1)。
 
 - **原著図4** — [使用版 PDF p.6](https://arxiv.org/pdf/2612.08307v1#page=6)。図4は著者らのALMA観測の物理量換算とマップ・散布図。図1のJWST合成画像は採用図に含まれない。図4キャプションと§3.1に他者の図版の転載・個別の権利表示は見当たらない。 [版のライセンス表示](https://arxiv.org/abs/2612.08307v1) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。本文と一覧に掲載。図領域を切り出してPNG化し、パネル・軸・凡例は保持。 [掲載ファイル](ngc1365-dense-gas-chemistry/images/figure-4.png)（2025 × 1182 px、SHA-256: 9f8da1d9f1706e8618fb20b22f95cd40140bce7cc46608f3f72d75fe32fc260e）。確認日 2026-12-12。
+
+### disk-reconnection-chemistry
+
+[磁場が加速する粒子は、原始惑星系円盤の化学を変えるか](./disk-reconnection-chemistry/)。Valentin Brunn, Christian Rab, Daniele Galli, Marco Padovani, Alexandre Marcowith (2026), *Energetic particles accelerated via turbulent magnetic reconnection in protoplanetary discs -- II. Feedback on chemistry and observables*. Astronomy & Astrophysicsの関連DOIの記載あり（確認した本文はarXiv v1）。[arXiv v1](https://arxiv.org/abs/2612.13288v1) · [DOI](https://doi.org/10.1051/0004-6361/202661410)。
+
+- **原著図3** — [使用版 PDF p.7](https://arxiv.org/pdf/2612.13288v1#page=7)。図3は著者らのProDiMo基準モデルの合成スペクトルとその差分。図に第三者の画像・図版の転載表示は見当たらない。arXiv v1のCC BY 4.0表示を使用版の根拠とし、出版社版は取得・利用せず。PDFのESO著作権表示を維持してクレジットに記載。 [版のライセンス表示](https://arxiv.org/abs/2612.13288v1) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。本文と一覧に掲載。図領域を切り出してPNG化し、パネル・軸・凡例は保持。 [掲載ファイル](disk-reconnection-chemistry/images/figure-3.png)（1920 × 738 px、SHA-256: 1184bd76517e3af2c9b19f04dc3fd5d5ebc62e5a306e870ba3debf1012337df4）。確認日 2026-12-12。 · © ESO 2026
+
+### milky-way-molecular-disk-flaring
+
+[銀河系の外側で厚くなる分子雲の円盤](./milky-way-molecular-disk-flaring/)。Yan Sun, Xin Liu, Xin Zhou, Yang Su, Shaobo Zhang, Ji Yang, Xuepeng Chen, Qing-Zeng Yan, Shiyu Zhang, Xiangyu Ou, Ruiqi Dong, Yuan Li (2026), *The Flaring Molecular Cloud Disk of the Milky Way and Its Cloud-Motion Support: Insights from the MWISP Survey*. The Astrophysical Journal Letters 1013, L29（2026年12月11日オンライン刊行）。[出版社版](https://iopscience.iop.org/article/10.3847/2041-8213/aec43b)。
+
+- **原著図2** — [使用版 PDF p.4](https://iopscience.iop.org/article/10.3847/2041-8213/aec43b/pdf#page=4)。出版社版の論文冒頭と公式HTMLに著者による原著内容へのCC BY 4.0表示。図2は著者のMWISP分子雲カタログ解析。中性水素の比較線は既刊文献の参照プロファイルを著者が同じ軸上に作図しており図の転載表示は見当たらない。arXiv v1は非独占配布許諾のため素材に用いない。 [版のライセンス表示](https://iopscience.iop.org/article/10.3847/2041-8213/aec43b) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。本文と一覧に掲載。図領域を切り出してPNG化し、パネル・軸・凡例は保持。 [掲載ファイル](milky-way-molecular-disk-flaring/images/figure-2.png)（1755 × 1452 px、SHA-256: 4b30b9330408e5ad70b63b4ca88cc918f7d9b92e54bd7378c29b684e642a1ff4）。確認日 2026-12-12。 · © 2026 The Author(s)

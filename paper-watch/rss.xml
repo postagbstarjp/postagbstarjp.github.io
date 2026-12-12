@@ -7,10 +7,26 @@
     <language>ja</language>
     <atom:link href="https://postagbstarjp.github.io/paper-watch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>磁場が加速する粒子は、原始惑星系円盤の化学を変えるか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/disk-reconnection-chemistry/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/disk-reconnection-chemistry/</guid>
+      <description>磁気リコネクションで加速された粒子が原始惑星系円盤の化学反応と赤外線スペクトルに及ぼす影響を計算した研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
       <title>赤色巨星HD 56159の302日の変光周期と伴星の軌道</title>
       <link>https://postagbstarjp.github.io/paper-watch/hd56159-long-secondary-period/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/hd56159-long-secondary-period/</guid>
       <description>HD 56159の長二次周期とGaia DR4から求めた伴星の公転周期を比較し、伴星による変光の説明を検討した研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
+      <title>銀河系の外側で厚くなる分子雲の円盤</title>
+      <link>https://postagbstarjp.github.io/paper-watch/milky-way-molecular-disk-flaring/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/milky-way-molecular-disk-flaring/</guid>
+      <description>一酸化炭素の大規模電波サーベイに基づき、天の川銀河の分子雲の分布の厚みと雲の運動を調べた研究です。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-12-12</dc:date>
     </item>
@@ -387,22 +403,6 @@
       <link>https://postagbstarjp.github.io/paper-watch/krome-x-astrochemistry/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/krome-x-astrochemistry/</guid>
       <description>Lupiらは化学計算ライブラリKROME-Xを提案し、精度と速度を検証しています。高速化の幅は計算条件に依存します。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-24</dc:date>
-    </item>
-    <item>
-      <title>AIは、宇宙にまだ見つかっていない分子を探せるか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/neural-astrochemistry-tmc1/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/neural-astrochemistry-tmc1/</guid>
-      <description>Vargasらは、TMC-1の既知分子から構造と柱密度の関係を学習し、未検出分子の探索候補を提示しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-24</dc:date>
-    </item>
-    <item>
-      <title>酸素に富む星雲で、炭素の分子はどこから生まれるのか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/ngc6302-pah-formation/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/ngc6302-pah-formation/</guid>
-      <description>ClarkらはJWSTでNGC 6302のPAH放射を比較し、場所による違いから分子の状態と形成過程を議論しています。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-10-24</dc:date>
     </item>
