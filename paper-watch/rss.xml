@@ -7,6 +7,22 @@
     <language>ja</language>
     <atom:link href="https://postagbstarjp.github.io/paper-watch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>赤色巨星HD 56159の302日の変光周期と伴星の軌道</title>
+      <link>https://postagbstarjp.github.io/paper-watch/hd56159-long-secondary-period/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/hd56159-long-secondary-period/</guid>
+      <description>HD 56159の長二次周期とGaia DR4から求めた伴星の公転周期を比較し、伴星による変光の説明を検討した研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
+      <title>パルサーの電波で調べる星間OH分子の吸収線</title>
+      <link>https://postagbstarjp.github.io/paper-watch/pulsar-oh-pencil-beam/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/pulsar-oh-pencil-beam/</guid>
+      <description>パルサーPSR J1644−4559の電波を利用し、星間OH分子の吸収線の速度構造と励起状態を調べた研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
       <title>巨大な星に包まれた伴星は、どこまで接近するのか</title>
       <link>https://postagbstarjp.github.io/paper-watch/agb-weakened-inspirals/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/agb-weakened-inspirals/</guid>
@@ -387,22 +403,6 @@
       <link>https://postagbstarjp.github.io/paper-watch/alma2040-evolved-stars/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/alma2040-evolved-stars/</guid>
       <description>Velilla-Prietoらは、星の表面と質量放出をより多くの天体で比較するため、将来のALMAに必要な能力を提案しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-20</dc:date>
-    </item>
-    <item>
-      <title>巨大な星を取り巻く、 思いがけない星周シェル</title>
-      <link>https://postagbstarjp.github.io/paper-watch/vx-sgr-circumstellar-shell/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/vx-sgr-circumstellar-shell/</guid>
-      <description>ShapiroはVX Sgrから約0.59 pc離れた弧を報告し、質量放出の履歴と、なお議論が続く星の正体を検討しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-20</dc:date>
-    </item>
-    <item>
-      <title>惑星状星雲が生まれたばかりの姿を探る</title>
-      <link>https://postagbstarjp.github.io/paper-watch/vy-2-2-young-planetary-nebula/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/vy-2-2-young-planetary-nebula/</guid>
-      <description>CalaらはVy 2-2の若い電離ガスを分光し、約210年の運動学的年齢と、連星進化を示唆する証拠を報告しています。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-10-20</dc:date>
     </item>

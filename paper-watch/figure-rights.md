@@ -255,3 +255,15 @@
 - **独自補助図** — [原著 v1・PDF p.11](https://arxiv.org/pdf/2612.00141v1#page=11)。表1（PDF p.11）の件数から新規作図。分類保留の2天体は図の3群の集計から除外しており、論文全体の検出は191件。 数値から新規作図。 [掲載ファイル](red-giants-xray-rotation/images/figure-original.webp)（1450 × 790 px、SHA-256 `24469375b88c58673606dd7065d85dd69f6fb4d63fd3122ecb7fc43dced5101a`）。 分類保留の2天体（うち1天体がX線で検出）を除いたため、3群の合計は4,105天体、190検出です。
 
 原著v1の版表示は[arXivへの非独占配布許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html)。掲載画像は承認済みの独自補助図です。
+
+### pulsar-oh-pencil-beam
+
+[パルサーの電波で調べる星間OH分子の吸収線](./pulsar-oh-pencil-beam/)。Mengting Liu, Di Li, J. R. Dawson, Joel M. Weisberg, Michael P. Busch, Daniel R. Rybarczyk, George Hobbs, Donghui Quan, Chao-Wei Tsai, Thomas Bisbas (2026), *First High-Sensitivity OH Measurements toward a Pulsar (PSR J1644−4559)*. The Astrophysical Journal 1013, 77（2026年12月4日刊行）。[arXiv:2612.12456v1](https://arxiv.org/abs/2612.12456v1) · [DOI](https://doi.org/10.3847/1538-4357/aeb941)。
+
+- **原著図3** — [使用版 PDF p.7](https://arxiv.org/pdf/2612.12456v1#page=7)。著者らのパークスOH観測、ガウス成分分解、励起温度モデルの作図。図3キャプションに第三者図版の権利表示はない。図1・2のMopra COスペクトルは採用図に含まれない。出版社版もCC BY 4.0を明記。 [版のライセンス表示](https://arxiv.org/abs/2612.12456v1) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。本文と一覧に掲載。図領域を切り出してPNG化し、パネル・軸・凡例は保持。 [掲載ファイル](pulsar-oh-pencil-beam/images/figure-3.png)（2337 × 1356 px、SHA-256: 3befacfbfed947a08e17fab60c16156e7edc2843680d57a0aa1617aec45ec5c8）。確認日 2026-12-12。
+
+### hd56159-long-secondary-period
+
+[赤色巨星HD 56159の302日の変光周期と伴星の軌道](./hd56159-long-secondary-period/)。Piotr A. Kołaczek-Szymański, Patryk Iwanek, Dorota M. Skowron, Igor Soszyński, Grzegorz Pojmański, Lukasz Wyrzykowski (2026), *The Long Secondary Period in HD 56159 Cannot Be Caused by an Orbiting Companion*. The Astrophysical Journalに投稿中（arXiv v1の記載）。[arXiv:2612.15654v1](https://arxiv.org/abs/2612.15654v1)。
+
+- **原著図6** — [使用版 PDF p.9](https://arxiv.org/pdf/2612.15654v1#page=9)。著者らがGaia DR4の軌道解と三体系の安定性判定を使って作図した結果。図6のキャプション、§4と謝辞に転載図・第三者素材の表示はない。 [版のライセンス表示](https://arxiv.org/abs/2612.15654v1) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。本文と一覧に掲載。図領域を切り出してPNG化し、パネル・軸・凡例は保持。 [掲載ファイル](hd56159-long-secondary-period/images/figure-6.png)（1047 × 837 px、SHA-256: 3e857a1e53a9621331dea888410fac5b117c6a71a1f293816cb27b94ecf43b01）。確認日 2026-12-12。
