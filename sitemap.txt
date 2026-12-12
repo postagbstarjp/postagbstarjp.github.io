@@ -14,6 +14,8 @@ https://postagbstarjp.github.io/research/sio-linewidth-agb-rsg/
 https://postagbstarjp.github.io/research/water-fountain-candidates/
 https://postagbstarjp.github.io/notes/jeans-instability/
 https://postagbstarjp.github.io/paper-watch/
+https://postagbstarjp.github.io/paper-watch/pulsar-oh-pencil-beam/
+https://postagbstarjp.github.io/paper-watch/hd56159-long-secondary-period/
 https://postagbstarjp.github.io/paper-watch/shock-chromosphere-mass-transfer/
 https://postagbstarjp.github.io/paper-watch/ngc6302-pah-formation/
 https://postagbstarjp.github.io/paper-watch/neural-astrochemistry-tmc1/

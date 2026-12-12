@@ -408,3 +408,13 @@ CC BY-NC-SA 4.0の図は、広告枠、課金、紹介料付きリンク、製�
 - [掲載記事](./red-giants-xray-rotation/)。Cheyanne Shariat, Kareem El-Badry, Jim Fuller, Facundo Pérez Paolino, Antonio C. Rodriguez, Domani Sharkey (2026), *Getting Active: An X-ray census of red giant stars*.
 - 使用版 [arXiv:2612.00141v1](https://arxiv.org/abs/2612.00141v1) · [PDF](https://arxiv.org/pdf/2612.00141v1)。PASP投稿中（arXiv著者コメント）。
 - 図版の根拠は[図版権利記録](figure-rights.md#red-giants-xray-rotation)を参照。
+
+### pulsar-oh-pencil-beam
+
+- [掲載記事](./pulsar-oh-pencil-beam/)。Mengting Liu, Di Li, J. R. Dawson, Joel M. Weisberg, Michael P. Busch, Daniel R. Rybarczyk, George Hobbs, Donghui Quan, Chao-Wei Tsai, Thomas Bisbas (2026), *First High-Sensitivity OH Measurements toward a Pulsar (PSR J1644−4559)*. The Astrophysical Journal 1013, 77（2026年12月4日刊行）。[arXiv:2612.12456v1](https://arxiv.org/abs/2612.12456v1) · [DOI](https://doi.org/10.3847/1538-4357/aeb941)。
+- [使用版 PDF](https://arxiv.org/pdf/2612.12456v1) · [図版の権利確認記録](figure-rights.md#pulsar-oh-pencil-beam)。
+
+### hd56159-long-secondary-period
+
+- [掲載記事](./hd56159-long-secondary-period/)。Piotr A. Kołaczek-Szymański, Patryk Iwanek, Dorota M. Skowron, Igor Soszyński, Grzegorz Pojmański, Lukasz Wyrzykowski (2026), *The Long Secondary Period in HD 56159 Cannot Be Caused by an Orbiting Companion*. The Astrophysical Journalに投稿中（arXiv v1の記載）。[arXiv:2612.15654v1](https://arxiv.org/abs/2612.15654v1)。
+- [使用版 PDF](https://arxiv.org/pdf/2612.15654v1) · [図版の権利確認記録](figure-rights.md#hd56159-long-secondary-period)。

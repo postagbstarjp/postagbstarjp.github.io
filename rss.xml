@@ -16,6 +16,22 @@
       <dc:date>2026-12-12</dc:date>
     </item>
     <item>
+      <title>赤色巨星HD 56159の302日の変光周期と伴星の軌道</title>
+      <link>https://postagbstarjp.github.io/paper-watch/hd56159-long-secondary-period/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/hd56159-long-secondary-period/</guid>
+      <description>HD 56159の長二次周期とGaia DR4から求めた伴星の公転周期を比較し、伴星による変光の説明を検討した研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
+      <title>パルサーの電波で調べる星間OH分子の吸収線</title>
+      <link>https://postagbstarjp.github.io/paper-watch/pulsar-oh-pencil-beam/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/pulsar-oh-pencil-beam/</guid>
+      <description>パルサーPSR J1644−4559の電波を利用し、星間OH分子の吸収線の速度構造と励起状態を調べた研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
       <title>AI時代、優秀な研究者は年間何本の論文を書くのか</title>
       <link>https://postagbstarjp.github.io/thoughts/ai-research-productivity/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/thoughts/ai-research-productivity/</guid>
@@ -470,22 +486,6 @@
       <description>Rudnitskijの2002年の論文は、水メーザーの変動と衝撃波の関係を論じています。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-10-30</dc:date>
-    </item>
-    <item>
-      <title>広い分子線は、本当にガスが激しく動いているからか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/ammonia-multiple-velocity-components/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/ammonia-multiple-velocity-components/</guid>
-      <description>Withersらはアンモニアの複数速度成分を分離し、重なりを考慮すると個々のガスの線幅が小さくなると報告しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-24</dc:date>
-    </item>
-    <item>
-      <title>宇宙の化学反応を、もっと速く計算する</title>
-      <link>https://postagbstarjp.github.io/paper-watch/krome-x-astrochemistry/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/krome-x-astrochemistry/</guid>
-      <description>Lupiらは化学計算ライブラリKROME-Xを提案し、精度と速度を検証しています。高速化の幅は計算条件に依存します。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-24</dc:date>
     </item>
   </channel>
 </rss>
