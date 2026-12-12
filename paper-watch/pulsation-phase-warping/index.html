@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="セファイドの光度曲線と視線速度曲線を、位相の変換を取り入れたフーリエ級数で近似する方法を提案した研究です。">
+  <title>脈動する星の非対称な変光曲線を少ないパラメータで表す｜中島の研究ウォッチ｜中島淳一</title>
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../paper-watch.css">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="canonical" href="https://postagbstarjp.github.io/paper-watch/pulsation-phase-warping/">
+<!-- site-publish head -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://postagbstarjp.github.io/paper-watch/pulsation-phase-warping/#webpage","url":"https://postagbstarjp.github.io/paper-watch/pulsation-phase-warping/","name":"脈動する星の非対称な変光曲線を少ないパラメータで表す","description":"セファイドの光度曲線と視線速度曲線を、位相の変換を取り入れたフーリエ級数で近似する方法を提案した研究です。","inLanguage":"ja","isPartOf":{"@id":"https://postagbstarjp.github.io/#website"},"mainEntity":{"@id":"https://postagbstarjp.github.io/paper-watch/pulsation-phase-warping/#article"}},{"@type":"BlogPosting","@id":"https://postagbstarjp.github.io/paper-watch/pulsation-phase-warping/#article","url":"https://postagbstarjp.github.io/paper-watch/pulsation-phase-warping/","headline":"脈動する星の非対称な変光曲線を少ないパラメータで表す","description":"セファイドの光度曲線と視線速度曲線を、位相の変換を取り入れたフーリエ級数で近似する方法を提案した研究です。","inLanguage":"ja","mainEntityOfPage":{"@id":"https://postagbstarjp.github.io/paper-watch/pulsation-phase-warping/#webpage"},"isPartOf":{"@id":"https://postagbstarjp.github.io/updates/#blog"},"articleSection":"中島の研究ウォッチ","datePublished":"2026-12-12"}]}</script>
+<link rel="alternate" type="application/rss+xml" title="中島の研究ウォッチ（RSS）" href="https://postagbstarjp.github.io/paper-watch/rss.xml">
+<!-- /site-publish head -->
+<!-- site-publish analytics -->
+  <script src="/analytics-consent.js?v=20261206.2" defer></script>
+<!-- /site-publish analytics -->
+</head>
+<body class="research-page watch-page">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header"><div class="header-inner">
+    <a class="site-name" href="../../" aria-label="中島淳一 ホーム"><span lang="ja">中島淳一</span><span lang="en">Jun-ichi Nakashima</span></a>
+    <p class="site-description" lang="en">Astronomy, notes &amp; essays</p>
+  </div></header>
+  <main id="main" class="research-main" tabindex="-1">
+    <nav class="article-nav" aria-label="現在の位置"><a href="../../">ホーム</a><span aria-hidden="true"> / </span><a href="../">中島の研究ウォッチ</a><span aria-hidden="true"> / </span><span aria-current="page">変光星・観測解析</span></nav>
+    <article aria-labelledby="article-title">
+      <header class="article-header">
+        <p class="eyebrow" lang="en">Research Watch</p>
+        <p class="article-date">記事公開：<time datetime="2026-12-12">2026年12月12日</time> · 他の研究者の論文紹介</p>
+        <h1 id="article-title">脈動する星の非対称な変光曲線を少ないパラメータで表す</h1>
+        <p class="article-lead">セファイド型変光星の明るさを時間に対して記録すると、増光と減光の速さが異なる非対称な曲線が見られます。このような曲線を限られた観測データから求めるには、少ないパラメータで曲線の形を再現する方法が役立ちます。</p>
+        <p class="paper-status">The Astrophysical Journal Lettersに投稿中（arXiv v1の記載）<br><a href="https://arxiv.org/abs/2612.12077v1">原著を読む</a></p>
+      </header>
+      <div class="article-body">
+        <section aria-labelledby="section-1">
+          <h2 id="section-1">一周の中で時間の刻み方を変える</h2>
+          <p>周期的な変化は、周期の異なる正弦波や余弦波を足し合わせたフーリエ級数で表せます。一周期を0から1で表したものが位相です。基本の波を一つ使うと滑らかな上下動になりますが、急に明るくなり、ゆっくり暗くなるような曲線を描くには、通常、基本の波の周期を2分の1、3分の1と短くした波を重ねます。最も短い波が一周期に繰り返す回数が、級数の次数です。使う波を増やせば細かな曲がり方を表せる一方、観測点が少ない区間では、点の間を埋めるために作られた起伏が実際の変光に見えてしまうことがあります。</p>
+          <p>PileckiとGonzálezは、フーリエ級数を当てはめる前に、曲線の急な部分に位相の幅を多く割り当てる方法を提案しました。横軸の刻み方を変えることで、急に変わる部分は新しい目盛では緩やかに見え、曲線全体が正弦波に近づきます。変換には、位相をどの程度伸び縮みさせるかと、周期のどの位置で変換を強くかけるかの二つを使います。計算後に元の位相で表示すれば、非対称な形の曲線が戻ります。変換の形は、楕円軌道上で時刻と位置を結び付ける計算から着想を得ています。ここでは星がどのように膨らむかを運動方程式で求める代わりに、観測された変化を表しやすい座標を作るために使います。</p>
+        </section>
+        <section aria-labelledby="section-2">
+          <h2 id="section-2">速度曲線に当てはめる</h2>
+          <p>膨らんだり縮んだりするセファイドでは、表面が観測者に近づく速さや遠ざかる速さも変わります。図1上段の例で、通常の位相にフーリエ級数を当てはめると、13次までの波を使います。この場合、定数項と各次数の正弦・余弦を合わせて27個の係数が必要です。位相を変換すると、同程度の残差のばらつき（0.40 km/s）が、6次までの波で得られました。変換に使う二つを含めて15パラメータで済み、小窓に示したように、細かい波で生じる余分な起伏も抑えられました。</p>
+          <p>下段は測定点が少ない場合です。通常の級数で次数を一つ変えるだけで、変化の急な部分を十分に描けない曲線から、点の間で大きく上下する曲線へ変わります。この例では位相を変換してから3次までの波を使うと、速度が急に下がる部分を含めて滑らかに近似できました。</p>
+          <figure class="research-figure">
+            <a href="./images/figure-2.png" aria-label="図1を原寸画像で開く"><img src="./images/figure-2.png" width="2052" height="990" alt="上段はセファイドの速度データに対する二つのフーリエ近似。位相変換ありの左は6次、従来法の右は13次で残差0.40 km/s。下段は少数の測定点から四つの方法で近似した例。" loading="lazy" decoding="async"></a>
+            <figcaption><span class="figure-number">図1（原著図2）</span>横軸は脈動の位相、縦軸は視線速度。上段は黒い観測点に対し、位相を変換してから6次のフーリエ級数を当てはめた場合（左）と、通常の位相のまま13次を使った場合（右）です。小窓は曲線の一部を拡大しています。下段は測定点の少ない例で、左から位相変換あり、通常のフーリエ級数、ガウス過程、スプラインによる近似です。 <span class="figure-source">出典：Bogumił Pilecki, Jorge Federico González（2026）、<a href="https://arxiv.org/pdf/2612.12077v1#page=4">Phase Warping: An Efficient Method for Fitting Pulsation Light and Radial Velocity Curves. Application to Classical Cepheids、図2（arXiv v1）</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>。原著PDFの図領域を切り出してPNG化。</span></figcaption>
+            <details class="figure-zoom"><summary>図を原寸で拡大する</summary><div class="figure-zoom-panel" tabindex="0" role="region" aria-label="図1の拡大表示"><img src="./images/figure-2.png" width="2052" height="990" alt="上段はセファイドの速度データに対する二つのフーリエ近似。位相変換ありの左は6次、従来法の右は13次で残差0.40 km/s。下段は少数の測定点から四つの方法で近似した例。" loading="lazy" decoding="async"></div></details>
+          </figure>
+        </section>
+        <section aria-labelledby="section-3">
+          <h2 id="section-3">光度曲線では効果に幅がある</h2>
+          <p>著者らはOGLE-IVのセファイドの光度曲線4,229件でも試しました。基本モードで脈動する星では、当てはまりとパラメータ数を両方考慮する基準で次数を選ぶと、位相変換後の従来法に対する次数の比は中央値で50%、パラメータ数は69%になりました。速度曲線の例の45%削減とは、比べ方と対象が異なります。振動の仕方が異なるセファイドのうち、第2倍音で脈動する星では、このデータに含まれるほぼすべての光度曲線を、位相を変換せずに一つの波で表せました。曲線がもともと正弦波に近い場合には、目盛を変える利点は小さくなります。</p>
+          <p>変光の途中に小さなこぶがある場合、こぶが周期のどこにあるかで変換の効き方が変わります。急な立ち上がりが主な非対称性なら少数の波で形を表せますが、別の場所に目立つ特徴があると、追加の波や別の変換が必要になります。遠い銀河のセファイドを赤外線で観測する場合のように、周期の一部しか測れないときは、平均の明るさを求める前に、測定点の間で曲線がどのような形を取るかを確かめることが大切です。</p>
+        </section>
+      </div>
+      <section class="paper-information" aria-labelledby="paper-title">
+        <p class="eyebrow" lang="en">Original paper</p>
+        <h2 id="paper-title">原著・出典情報</h2>
+        <p class="paper-name" lang="en">Phase Warping: An Efficient Method for Fitting Pulsation Light and Radial Velocity Curves. Application to Classical Cepheids</p>
+        <p class="paper-authors" lang="en">Bogumił Pilecki, Jorge Federico González</p>
+        <p>The Astrophysical Journal Lettersに投稿中（arXiv v1の記載）</p>
+        <p>arXiv:2612.12077v1</p>
+        <p><a href="https://arxiv.org/abs/2612.12077v1">原著の概要・書誌情報</a> · <a href="https://arxiv.org/pdf/2612.12077v1">原著本文（arXiv v1）</a></p>
+        <p class="paper-note"><a href="../sources.md#pulsation-phase-warping">出典記録</a> · <a href="../figure-rights.md#pulsation-phase-warping">図版の権利確認記録</a>。</p>
+      </section>
+      <aside class="related-articles" aria-label="関連して読む"><p>関連して読む：<a href="../lmc-oxygen-rich-miras/">光度曲線で調べる赤色巨星</a> <span aria-hidden="true">・</span> <a href="../mira-rubin-zy-period-luminosity/">周期と光度を測る</a></p></aside>
+      <nav class="article-return" aria-label="関連ページへの案内"><a href="../">← 中島の研究ウォッチ一覧</a><a href="../../">ホームへ戻る</a></nav>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="footer-inner">
+<!-- site-publish footer navigation -->
+      <nav class="site-common-nav" aria-label="フッターのサイト共通メニュー">
+        <ul>
+          <li><a href="/updates/">新着記事</a></li>
+          <li><a href="/rss.xml">RSSで購読</a></li>
+          <li><a href="/archive/">サイト総目録</a></li>
+          <li><a href="/privacy/">プライバシーポリシー</a></li>
+          <li id="analytics-settings" hidden><button type="button">アクセス解析の設定</button></li>
+        </ul>
+      </nav>
+<!-- /site-publish footer navigation -->
+<p class="copyright"><span aria-hidden="true">©</span> Jun-ichi Nakashima</p></div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "af9dc6af89aa4a5196e4b3d14166c4e8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

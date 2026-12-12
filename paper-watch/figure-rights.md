@@ -264,6 +264,24 @@
 
 ### hd56159-long-secondary-period
 
-[赤色巨星HD 56159の302日の変光周期と伴星の軌道](./hd56159-long-secondary-period/)。Piotr A. Kołaczek-Szymański, Patryk Iwanek, Dorota M. Skowron, Igor Soszyński, Grzegorz Pojmański, Lukasz Wyrzykowski (2026), *The Long Secondary Period in HD 56159 Cannot Be Caused by an Orbiting Companion*. The Astrophysical Journalに投稿中（arXiv v1の記載）。[arXiv:2612.15654v1](https://arxiv.org/abs/2612.15654v1)。
+[赤色巨星HD 56159の302日の変光周期と伴星の軌道](./hd56159-long-secondary-period/)。Piotr A. Kołaczek-Szymański, Patryk Iwanek, Dorota M. Skowron, Igor Soszyński, Grzegorz Pojmański, Łukasz Wyrzykowski (2026), *The Long Secondary Period in HD 56159 Cannot Be Caused by an Orbiting Companion*. The Astrophysical Journalに投稿中（arXiv v1の記載）。[arXiv:2612.15654v1](https://arxiv.org/abs/2612.15654v1)。
 
 - **原著図6** — [使用版 PDF p.9](https://arxiv.org/pdf/2612.15654v1#page=9)。著者らがGaia DR4の軌道解と三体系の安定性判定を使って作図した結果。図6のキャプション、§4と謝辞に転載図・第三者素材の表示はない。 [版のライセンス表示](https://arxiv.org/abs/2612.15654v1) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。本文と一覧に掲載。図領域を切り出してPNG化し、パネル・軸・凡例は保持。 [掲載ファイル](hd56159-long-secondary-period/images/figure-6.png)（1047 × 837 px、SHA-256: 3e857a1e53a9621331dea888410fac5b117c6a71a1f293816cb27b94ecf43b01）。確認日 2026-12-12。
+
+### psr-b1259-gaia-vlbi-masses
+
+[光と電波で測るパルサー連星の二つの質量](./psr-b1259-gaia-vlbi-masses/)。Yingjie Li, Xianjin Shen, Zehao Lin, Dejian Liu, Kangteng Chang, Jingjing Li, Yao Huang, Xiuhui Chen, Ye Xu (2026), *Geometric Determination of Both Component Masses and Orbital Elements in PSR B1259-63/LS 2883*. arXivプレプリント（出版社版の掲載状況未確認）。[arXiv:2612.15999v1](https://arxiv.org/abs/2612.15999v1)。
+
+- **原著図1** — [使用版 PDF p.4](https://arxiv.org/pdf/2612.15999v1#page=4)。図1はGaia DR4とMiller-Jonesら（2018）の電波位置測定値を著者らが同時解析して新規作図したもの。図1キャプションと§2にデータの出典があり、第三者が制作した図の転載や個別の権利条件の表示は見当たらない。 [版のライセンス表示](https://arxiv.org/abs/2612.15999v1) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。本文と一覧に掲載。図領域を切り出してPNG化し、パネル・軸・凡例は保持。 [掲載ファイル](psr-b1259-gaia-vlbi-masses/images/figure-1.png)（1893 × 1392 px、SHA-256: b44aedc72ebae5c4981ab4c5079c6ba7ab43647231095b9c5fdf556856353992）。確認日 2026-12-12。
+
+### pulsation-phase-warping
+
+[脈動する星の非対称な変光曲線を少ないパラメータで表す](./pulsation-phase-warping/)。Bogumił Pilecki, Jorge Federico González (2026), *Phase Warping: An Efficient Method for Fitting Pulsation Light and Radial Velocity Curves. Application to Classical Cepheids*. The Astrophysical Journal Lettersに投稿中（arXiv v1の記載）。[arXiv:2612.12077v1](https://arxiv.org/abs/2612.12077v1)。
+
+- **原著図2** — [使用版 PDF p.4](https://arxiv.org/pdf/2612.12077v1#page=4)。著者がセファイドの視線速度を複数の近似法で比較して作図。図2キャプション、§3.1、データ公開節に転載図や個別の権利条件の表示は見当たらない。 [版のライセンス表示](https://arxiv.org/abs/2612.12077v1) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。本文と一覧に掲載。図領域を切り出してPNG化し、パネル・軸・凡例は保持。 [掲載ファイル](pulsation-phase-warping/images/figure-2.png)（2052 × 990 px、SHA-256: 4d96a62ed3cbec08dd07cda50e07ff0dabe80f7d49b88315f02a797a1ec637cc）。確認日 2026-12-12。
+
+### ngc1365-dense-gas-chemistry
+
+[銀河NGC 1365の高密度分子ガスと星形成](./ngc1365-dense-gas-chemistry/)。Blake Ledger, Vreda Kensy, Sara L. Ellison, Christine D. Wilson, Sophia Stuber, Mallory Thorp, Toshiki Saito, Ashley Bemis, Osvald Klimi (2026), *ALMA reveals 200 pc-scale variations in the dense gas fraction and dense gas star formation efficiency in NGC 1365*. The Open Journal of Astrophysicsに投稿中（arXiv v1の記載）。[arXiv:2612.08307v1](https://arxiv.org/abs/2612.08307v1)。
+
+- **原著図4** — [使用版 PDF p.6](https://arxiv.org/pdf/2612.08307v1#page=6)。図4は著者らのALMA観測の物理量換算とマップ・散布図。図1のJWST合成画像は採用図に含まれない。図4キャプションと§3.1に他者の図版の転載・個別の権利表示は見当たらない。 [版のライセンス表示](https://arxiv.org/abs/2612.08307v1) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。本文と一覧に掲載。図領域を切り出してPNG化し、パネル・軸・凡例は保持。 [掲載ファイル](ngc1365-dense-gas-chemistry/images/figure-4.png)（2025 × 1182 px、SHA-256: 9f8da1d9f1706e8618fb20b22f95cd40140bce7cc46608f3f72d75fe32fc260e）。確認日 2026-12-12。
