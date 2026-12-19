@@ -8,6 +8,14 @@
     <atom:link href="https://postagbstarjp.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>2026年12月19日号</title>
+      <link>https://postagbstarjp.github.io/astronomy-news/2026/2026-12-19/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/astronomy-news/2026/2026-12-19/</guid>
+      <description>今週は、中国の望遠鏡を用いた超新星や恒星の磁気活動の研究、星形成領域の運動、初期宇宙の元素組成と初代星の候補、重力波カタログの更新、太陽系探査などを取り上げます。</description>
+      <category>天文学ニュースウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
       <title>2026年12月12日号</title>
       <link>https://postagbstarjp.github.io/astronomy-news/2026/2026-12-12/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/astronomy-news/2026/2026-12-12/</guid>
@@ -476,14 +484,6 @@
       <link>https://postagbstarjp.github.io/paper-watch/betelgeuse-potential-red-nova/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/betelgeuse-potential-red-nova/</guid>
       <description>Leonhardes-Barbozaらはベテルギウスに伴星が存在し合体すると仮定し、その初期の光を計算しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-30</dc:date>
-    </item>
-    <item>
-      <title>ダストで隠せば、弱い爆発に見えるのか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/dust-electron-capture-supernovae/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/dust-electron-capture-supernovae/</guid>
-      <description>Takeichiらは爆発の光とダストの相互作用を計算し、赤い突発天体の明るさと色を同時に説明できるか検討しています。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-10-30</dc:date>
     </item>
