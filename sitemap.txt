@@ -14,6 +14,12 @@ https://postagbstarjp.github.io/research/sio-linewidth-agb-rsg/
 https://postagbstarjp.github.io/research/water-fountain-candidates/
 https://postagbstarjp.github.io/notes/jeans-instability/
 https://postagbstarjp.github.io/paper-watch/
+https://postagbstarjp.github.io/paper-watch/swag-water-masers/
+https://postagbstarjp.github.io/paper-watch/galactic-carbon-miras/
+https://postagbstarjp.github.io/paper-watch/gaia-secular-parallax/
+https://postagbstarjp.github.io/paper-watch/stellar-collision-mass-loss/
+https://postagbstarjp.github.io/paper-watch/alma-band1-pebbles/
+https://postagbstarjp.github.io/paper-watch/abell-2597-molecular-heating/
 https://postagbstarjp.github.io/paper-watch/pulsar-oh-pencil-beam/
 https://postagbstarjp.github.io/paper-watch/hd56159-long-secondary-period/
 https://postagbstarjp.github.io/paper-watch/psr-b1259-gaia-vlbi-masses/
