@@ -7,6 +7,54 @@
     <language>ja</language>
     <atom:link href="https://postagbstarjp.github.io/paper-watch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>巨大ブラックホールは、星の材料を温めている</title>
+      <link>https://postagbstarjp.github.io/paper-watch/abell-2597-molecular-heating/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/abell-2597-molecular-heating/</guid>
+      <description>銀河団Abell 2597で巨大ブラックホールのジェットと温かい分子水素の関係を観測。ガスの加熱が星形成に影響する可能性を示しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
+      <title>ALMAの新しい波長帯で探る、惑星になる前の小さな粒</title>
+      <link>https://postagbstarjp.github.io/paper-watch/alma-band1-pebbles/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/alma-band1-pebbles/</guid>
+      <description>ALMA Band 1によるHD 163296の原始惑星系円盤の画像を使い、長波長の観測が塵の最大サイズや質量の推定に役立つことを調べました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
+      <title>太陽系の運動によって、遠方の銀河はどのように動いて見えるか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/gaia-secular-parallax/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/gaia-secular-parallax/</guid>
+      <description>80の近傍銀河に属する恒星の固有運動を利用し、太陽系の運動による永年視差の暫定的な証拠を報告した研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
+      <title>銀河系の外側ほど高くなる、炭素に富むミラ型変光星の割合</title>
+      <link>https://postagbstarjp.github.io/paper-watch/galactic-carbon-miras/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/galactic-carbon-miras/</guid>
+      <description>Gaia DR3などから選んだ31,227個のミラ型変光星を分析。炭素が豊富なミラ型変光星の割合が銀河系の外側ほど高いことを示しました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
+      <title>恒星の衝突で、より小さな星が大きな星の物質を吹き飛ばす</title>
+      <link>https://postagbstarjp.github.io/paper-watch/stellar-collision-mass-loss/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/stellar-collision-mass-loss/</guid>
+      <description>初期質量が太陽の60倍の星を用いた数値計算で、主系列終末期の星に中心を外れた衝突が起きると大量の物質が失われ得ることを示しました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
+      <title>銀河系の中心で、メーザーから恒星の風を探る</title>
+      <link>https://postagbstarjp.github.io/paper-watch/swag-water-masers/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/swag-water-masers/</guid>
+      <description>銀河中心の水メーザー593源を調べ、進化した星では水とSiOのメーザーが示す速度の違いから恒星風の加速を検討した研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
       <title>磁場が加速する粒子は、原始惑星系円盤の化学を変えるか</title>
       <link>https://postagbstarjp.github.io/paper-watch/disk-reconnection-chemistry/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/disk-reconnection-chemistry/</guid>
@@ -357,54 +405,6 @@
       <description>Darlingらは銀河中心の15個のSiOメーザー星の30年の観測を統合し、位置の基準とその限界を調べています。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-10-30</dc:date>
-    </item>
-    <item>
-      <title>星のまわりで、分子の鎖はどこまで長くなるのか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/irc10216-silicon-carbon-chains/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/irc10216-silicon-carbon-chains/</guid>
-      <description>Millarは炭素星IRC+10216の化学反応網を計算し、観測済みの分子と未検出の長い鎖を比較しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-30</dc:date>
-    </item>
-    <item>
-      <title>赤色巨星の脈動から、銀河の昔をたどる</title>
-      <link>https://postagbstarjp.github.io/paper-watch/lmc-agb-star-formation-history/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/lmc-agb-star-formation-history/</guid>
-      <description>SchultheisらはAGB星の脈動と化学組成を使い、大マゼラン雲の星形成史を二つの年齢較正で調べています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-30</dc:date>
-    </item>
-    <item>
-      <title>7万個の赤色巨星が語る、星の晩年</title>
-      <link>https://postagbstarjp.github.io/paper-watch/oxygen-rich-agb-star-catalog/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/oxygen-rich-agb-star-catalog/</guid>
-      <description>Suhは銀河系と大マゼラン雲の酸素過剰AGB星を比較し、銀河系の70,877天体を収めたカタログを提示しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-30</dc:date>
-    </item>
-    <item>
-      <title>星の鼓動は、メーザーをどう変えるのか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/variable-star-molecular-masers/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/variable-star-molecular-masers/</guid>
-      <description>Rudnitskijの2002年の論文は、水メーザーの変動と衝撃波の関係を論じています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-30</dc:date>
-    </item>
-    <item>
-      <title>広い分子線は、本当にガスが激しく動いているからか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/ammonia-multiple-velocity-components/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/ammonia-multiple-velocity-components/</guid>
-      <description>Withersらはアンモニアの複数速度成分を分離し、重なりを考慮すると個々のガスの線幅が小さくなると報告しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-24</dc:date>
-    </item>
-    <item>
-      <title>宇宙の化学反応を、もっと速く計算する</title>
-      <link>https://postagbstarjp.github.io/paper-watch/krome-x-astrochemistry/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/krome-x-astrochemistry/</guid>
-      <description>Lupiらは化学計算ライブラリKROME-Xを提案し、精度と速度を検証しています。高速化の幅は計算条件に依存します。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-24</dc:date>
     </item>
   </channel>
 </rss>

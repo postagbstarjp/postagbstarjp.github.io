@@ -297,3 +297,48 @@
 [銀河系の外側で厚くなる分子雲の円盤](./milky-way-molecular-disk-flaring/)。Yan Sun, Xin Liu, Xin Zhou, Yang Su, Shaobo Zhang, Ji Yang, Xuepeng Chen, Qing-Zeng Yan, Shiyu Zhang, Xiangyu Ou, Ruiqi Dong, Yuan Li (2026), *The Flaring Molecular Cloud Disk of the Milky Way and Its Cloud-Motion Support: Insights from the MWISP Survey*. The Astrophysical Journal Letters 1013, L29（2026年12月11日オンライン刊行）。[出版社版](https://iopscience.iop.org/article/10.3847/2041-8213/aec43b)。
 
 - **原著図2** — [使用版 PDF p.4](https://iopscience.iop.org/article/10.3847/2041-8213/aec43b/pdf#page=4)。出版社版の論文冒頭と公式HTMLに著者による原著内容へのCC BY 4.0表示。図2は著者のMWISP分子雲カタログ解析。中性水素の比較線は既刊文献の参照プロファイルを著者が同じ軸上に作図しており図の転載表示は見当たらない。arXiv v1は非独占配布許諾のため素材に用いない。 [版のライセンス表示](https://iopscience.iop.org/article/10.3847/2041-8213/aec43b) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。本文と一覧に掲載。図領域を切り出してPNG化し、パネル・軸・凡例は保持。 [掲載ファイル](milky-way-molecular-disk-flaring/images/figure-2.png)（1755 × 1452 px、SHA-256: 4b30b9330408e5ad70b63b4ca88cc918f7d9b92e54bd7378c29b684e642a1ff4）。確認日 2026-12-12。 · © 2026 The Author(s)
+
+### swag-water-masers
+
+[銀河系の中心で、メーザーから恒星の風を探る](./swag-water-masers/)。Dylan Ward, Jürgen Ott, David S. Meier, Adam Ginsburg, Tierra M. Candelaria, Dana K. Baylis-Aguirre, Nazar Budaiev, Philip G. Edwards, Christian Henkel, James M. Jackson, Sergio Martín, Elisabeth A. C. Mills, Mark R. Morris, Fabian Walter (2026), *Searching for Water Masers in the Central Molecular Zone with SWAG*。[arXiv:2612.27470v1](https://arxiv.org/abs/2612.27470v1)。
+
+- **原著図15** — Ward et al.（2026）、原著図15。© 著者。 原著図・キャプション · CC BY 4.0。PDFから図領域を抽出、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.27470v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](swag-water-masers/images/figure-01.webp)（738 × 582 px、SHA-256: 1984ab32c0fefc6d29fbdfaa249e65eb54476af28f12dabccf07bda5f97fa6e9）。確認日 2026-12-19。
+- **原著図16** — Ward et al.（2026）、原著図16。© 著者。 原著図・キャプション · CC BY 4.0。PDFから図領域を抽出、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.27470v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](swag-water-masers/images/figure-02.webp)（1551 × 1200 px、SHA-256: 98328532f171553abb3b0cbfa7a1f092113b4814265a32298f58ea653287d9e2）。確認日 2026-12-19。
+- **原著図20** — Ward et al.（2026）、原著図20。© 著者。 原著図・キャプション · CC BY 4.0。PDFから図領域を抽出、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.27470v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](swag-water-masers/images/figure-03.webp)（1545 × 1242 px、SHA-256: d8eb95fbf6a1ba4a8d75e788363fe64fecb0058233ba8ddb612d0b3ce3af5bfc）。確認日 2026-12-19。
+
+### galactic-carbon-miras
+
+[銀河系の外側ほど高くなる、炭素に富むミラ型変光星の割合](./galactic-carbon-miras/)。Noriyuki Matsunaga, Arief Ahmad (2026), *The carbon-rich fraction of Mira variables across the Galactic disk: a stellar-population perspective*。[arXiv:2612.19972v1](https://arxiv.org/abs/2612.19972v1)。
+
+- **原著図4** — Matsunaga & Ahmad（2026）、原著図4。© 著者。 原著図・キャプション · CC BY 4.0。版別HTMLの原画像を取得、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.19972v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](galactic-carbon-miras/images/figure-01.webp)（1406 × 1596 px、SHA-256: 209b9ece67c511d70df4cb3dbf489c9ae8e45a7a7e36a52b450afab54d9542cd）。確認日 2026-12-19。
+- **原著図5** — Matsunaga & Ahmad（2026）、原著図5。© 著者。 原著図・キャプション · CC BY 4.0。版別HTMLの原画像を取得、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.19972v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](galactic-carbon-miras/images/figure-02.webp)（1760 × 1210 px、SHA-256: 2e3af150b918e830f8fac587391d5cd44919413de8876e035a3fe544b2a5591e）。確認日 2026-12-19。
+- **原著図8** — Matsunaga & Ahmad（2026）、原著図8。© 著者。 原著図・キャプション · CC BY 4.0。PDFから図領域を抽出、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.19972v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](galactic-carbon-miras/images/figure-03.webp)（1524 × 1011 px、SHA-256: d90db9642f2a86df0f7d3d5ad0d600e3f1816aea46afe140c38b59f8a407dddb）。確認日 2026-12-19。
+
+### gaia-secular-parallax
+
+[太陽系の運動によって、遠方の銀河はどのように動いて見えるか](./gaia-secular-parallax/)。Tianqing Zhang, Risa H. Wechsler (2026), *Secular Parallax beyond the Local Group from Resolved Stars in Gaia DR4*。[arXiv:2612.29414v1](https://arxiv.org/abs/2612.29414v1)。
+
+- **原著図4** — Zhang & Wechsler（2026）、原著図4。© 著者。 原著図・キャプション · CC BY 4.0。PDFから図領域を抽出、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.29414v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](gaia-secular-parallax/images/figure-01.webp)（1545 × 642 px、SHA-256: a7c423e5b1a2db0a76fe598a368ef7c3c617a82cfe6e8ef505c89c7f82a7b24f）。確認日 2026-12-19。
+
+### stellar-collision-mass-loss
+
+[恒星の衝突で、より小さな星が大きな星の物質を吹き飛ばす](./stellar-collision-mass-loss/)。Julian Leon Saling, Michela Mapelli, M. Paola Vaccaro, Irene Paulus (2026), *Enhanced Mass Loss in Off-Axis Stellar Collisions Involving Terminal-Age Main-Sequence Stars*。[arXiv:2612.24725v1](https://arxiv.org/abs/2612.24725v1)。
+
+- **原著図1** — Saling et al.（2026）、原著図1。© 著者。 原著図・キャプション · CC BY 4.0。PDFから図領域を抽出、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.24725v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](stellar-collision-mass-loss/images/figure-01.webp)（1545 × 558 px、SHA-256: af0bbe0dade6a215a7286882ef691250813f9104dccdd9948113302ebf516b3b）。確認日 2026-12-19。
+- **原著図2** — Saling et al.（2026）、原著図2。© 著者。 原著図・キャプション · CC BY 4.0。PDFから図領域を抽出、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.24725v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](stellar-collision-mass-loss/images/figure-02.webp)（1545 × 1038 px、SHA-256: 80186ba432cea716a778e3a481f80b14cc9ce2bec794a7537f07f63a311a50ad）。確認日 2026-12-19。
+
+### alma-band1-pebbles
+
+[ALMAの新しい波長帯で探る、惑星になる前の小さな粒](./alma-band1-pebbles/)。James M. Miley, Elizabeth Artur de la Villarmois, Miguel Cárcamo, Sebastian Pérez, Anibal Sierra, John Ilee, Miguel Vioque (2026), *Probing pebbles with the first ALMA Band 1 image of the HD 163296 protoplanetary disc*。[arXiv:2612.21925v1](https://arxiv.org/abs/2612.21925v1)。
+
+- **原著図1（上段）** — Miley et al.（2026）、原著図1（上段）。© 著者。 原著図・キャプション · CC BY 4.0。版別HTMLの上段パネルのみ取得（他パネルを省略）、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.21925v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](alma-band1-pebbles/images/figure-01.webp)（800 × 700 px、SHA-256: 1412641a179db4926861491cb8a92ee7c197f506e94c0f1ec2ce8d2f8af4730e）。確認日 2026-12-19。
+- **原著図4** — Miley et al.（2026）、原著図4。© 著者。 原著図・キャプション · CC BY 4.0。PDFから図領域を抽出、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.21925v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](alma-band1-pebbles/images/figure-02.webp)（1036 × 776 px、SHA-256: 9b04ae1dca1b1f74665a3f60c13eaf8ab259741966b1e87fa660cc29cbaef2aa）。確認日 2026-12-19。
+- **原著図13** — Miley et al.（2026）、原著図13。© 著者。 原著図・キャプション · CC BY 4.0。PDFから図領域を抽出、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.21925v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](alma-band1-pebbles/images/figure-03.webp)（777 × 1062 px、SHA-256: b05f41281e574734d68e4bdf36207fc090131df67ae23595a11d94d1f125177b）。確認日 2026-12-19。
+- 使用版PDFのESO著作権表示を確認。使用版の明示ライセンス CC BY 4.0 に基づく。
+
+### abell-2597-molecular-heating
+
+[巨大ブラックホールは、星の材料を温めている](./abell-2597-molecular-heating/)。Osase Omoruyi, Grant R. Tremblay, Michael Reefe, Francoise Combes, Megan Donahue, Jade A. Gray, Stefi A. Baum, Elizabeth L. Blanton, Esra Bulbul, Tracy E. Clarke, Thomas Connor, Timothy A. Davis, Alastair C. Edge, Louise O. V. Edwards, Andrew C. Fabian, Christine Forman, William R. Forman, Massimo Gaspari, Salmoli Ghosh, Pierre Guillard, Julie Hlavacek-Larrondo, Ralph P. Kraft, Yuan Li, Michael A. McDonald, Brian R. McNamara, Christopher P O&#x27;Dea, Patrick Ogle, J. B. Raymond Oonk, Fabio Pacucci, Scott W. Randall, H. R. Russell, Philippe Salomé, Aurora Simionescu, Yuanyuan Su, Ming Sun, Prathamesh Tamhane, Belinda Wilkes, Keduse Worku (2026), *Stirring the Heart of the Fountain: JWST&#x27;s View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597*。[arXiv:2612.29438v1](https://arxiv.org/abs/2612.29438v1)。
+
+- **原著図5** — Omoruyi et al.（2026）、原著図5。© 著者。 原著図・キャプション · CC BY 4.0。PDFから図領域を抽出、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.29438v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](abell-2597-molecular-heating/images/figure-01.webp)（1530 × 1365 px、SHA-256: e97de44b2cc0e0009aa9dcbb92b7387167abdfb3ab89d704127456745448cfa2）。確認日 2026-12-19。
+- **原著図7** — Omoruyi et al.（2026）、原著図7。© 著者。 原著図・キャプション · CC BY 4.0。PDFから図領域を抽出、可逆WebP変換（色・科学的内容変更なし）。 [使用版](https://arxiv.org/abs/2612.29438v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [掲載ファイル](abell-2597-molecular-heating/images/figure-02.webp)（1530 × 1311 px、SHA-256: 16194ea6dcee493217db76616eaf79060501b30cb106abc897b99bbf0b77e8c7）。確認日 2026-12-19。

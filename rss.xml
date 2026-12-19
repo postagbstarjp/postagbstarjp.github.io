@@ -16,6 +16,54 @@
       <dc:date>2026-12-19</dc:date>
     </item>
     <item>
+      <title>巨大ブラックホールは、星の材料を温めている</title>
+      <link>https://postagbstarjp.github.io/paper-watch/abell-2597-molecular-heating/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/abell-2597-molecular-heating/</guid>
+      <description>銀河団Abell 2597で巨大ブラックホールのジェットと温かい分子水素の関係を観測。ガスの加熱が星形成に影響する可能性を示しています。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
+      <title>ALMAの新しい波長帯で探る、惑星になる前の小さな粒</title>
+      <link>https://postagbstarjp.github.io/paper-watch/alma-band1-pebbles/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/alma-band1-pebbles/</guid>
+      <description>ALMA Band 1によるHD 163296の原始惑星系円盤の画像を使い、長波長の観測が塵の最大サイズや質量の推定に役立つことを調べました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
+      <title>太陽系の運動によって、遠方の銀河はどのように動いて見えるか</title>
+      <link>https://postagbstarjp.github.io/paper-watch/gaia-secular-parallax/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/gaia-secular-parallax/</guid>
+      <description>80の近傍銀河に属する恒星の固有運動を利用し、太陽系の運動による永年視差の暫定的な証拠を報告した研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
+      <title>銀河系の外側ほど高くなる、炭素に富むミラ型変光星の割合</title>
+      <link>https://postagbstarjp.github.io/paper-watch/galactic-carbon-miras/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/galactic-carbon-miras/</guid>
+      <description>Gaia DR3などから選んだ31,227個のミラ型変光星を分析。炭素が豊富なミラ型変光星の割合が銀河系の外側ほど高いことを示しました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
+      <title>恒星の衝突で、より小さな星が大きな星の物質を吹き飛ばす</title>
+      <link>https://postagbstarjp.github.io/paper-watch/stellar-collision-mass-loss/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/stellar-collision-mass-loss/</guid>
+      <description>初期質量が太陽の60倍の星を用いた数値計算で、主系列終末期の星に中心を外れた衝突が起きると大量の物質が失われ得ることを示しました。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
+      <title>銀河系の中心で、メーザーから恒星の風を探る</title>
+      <link>https://postagbstarjp.github.io/paper-watch/swag-water-masers/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/swag-water-masers/</guid>
+      <description>銀河中心の水メーザー593源を調べ、進化した星では水とSiOのメーザーが示す速度の違いから恒星風の加速を検討した研究です。</description>
+      <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
       <title>2026年12月12日号</title>
       <link>https://postagbstarjp.github.io/astronomy-news/2026/2026-12-12/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/astronomy-news/2026/2026-12-12/</guid>
@@ -438,54 +486,6 @@
       <description>Munariらは長期分光と多波長観測から、弱い降着を示す44個の新しい共生星を確認しています。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-11-07</dc:date>
-    </item>
-    <item>
-      <title>千日を超えて脈打つ星は、なぜ炭素に富むのか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/long-period-carbon-mira/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/long-period-carbon-mira/</guid>
-      <description>Suenらは13個の長周期ミラ型変光星を分光し、約1060日の周期と炭素過剰の組成を持つスーパーAGB星候補を報告しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-11-07</dc:date>
-    </item>
-    <item>
-      <title>星が暗くなる時刻と、動きが変わる時刻のずれを読む</title>
-      <link>https://postagbstarjp.github.io/paper-watch/long-secondary-period-phase-offsets/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/long-secondary-period-phase-offsets/</guid>
-      <description>Skowronらは983個のLSP星の明るさと速度の位相差を比較し、周期と速度振幅も合わせて変動の原因を検討しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-11-07</dc:date>
-    </item>
-    <item>
-      <title>ネックレス星雲の輪と噴き出すガスは、同時にできたのか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/necklace-nebula-kinematics/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/necklace-nebula-kinematics/</guid>
-      <description>Santamaríaらは星雲の画像とガスの速度を三次元モデルで比べ、輪と双極構造に異なる放出の履歴がある可能性を調べています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-11-07</dc:date>
-    </item>
-    <item>
-      <title>巨星にのみ込まれた小さな伴星は、生き残れるか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/substellar-common-envelope-survivors/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/substellar-common-envelope-survivors/</guid>
-      <description>Mirandaらは共通外層進化を生き残る小さな伴星の数を予測し、外層の構造とエネルギーの仮定への依存を示しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-11-07</dc:date>
-    </item>
-    <item>
-      <title>AIが出した天文学の数値を、どこまで確かめられるか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/verifiable-astrophysics-agent-pipeline/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/verifiable-astrophysics-agent-pipeline/</guid>
-      <description>ZhouはX線偏光解析を行う半自律AIの仕組みを検証し、数値の出所を追えることと正しさの違いを論じています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-11-07</dc:date>
-    </item>
-    <item>
-      <title>ベテルギウスに伴星がのみ込まれたら</title>
-      <link>https://postagbstarjp.github.io/paper-watch/betelgeuse-potential-red-nova/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/betelgeuse-potential-red-nova/</guid>
-      <description>Leonhardes-Barbozaらはベテルギウスに伴星が存在し合体すると仮定し、その初期の光を計算しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-10-30</dc:date>
     </item>
   </channel>
 </rss>

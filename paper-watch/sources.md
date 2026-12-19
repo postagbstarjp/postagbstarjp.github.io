@@ -443,3 +443,64 @@ CC BY-NC-SA 4.0の図は、広告枠、課金、紹介料付きリンク、製�
 
 - [掲載記事](./milky-way-molecular-disk-flaring/)。Yan Sun, Xin Liu, Xin Zhou, Yang Su, Shaobo Zhang, Ji Yang, Xuepeng Chen, Qing-Zeng Yan, Shiyu Zhang, Xiangyu Ou, Ruiqi Dong, Yuan Li (2026), *The Flaring Molecular Cloud Disk of the Milky Way and Its Cloud-Motion Support: Insights from the MWISP Survey*. The Astrophysical Journal Letters 1013, L29（2026年12月11日オンライン刊行）。[出版社版](https://iopscience.iop.org/article/10.3847/2041-8213/aec43b)。
 - [使用版 PDF](https://iopscience.iop.org/article/10.3847/2041-8213/aec43b/pdf) · [図版の権利確認記録](figure-rights.md#milky-way-molecular-disk-flaring)。
+
+## 銀河系の中心で、メーザーから恒星の風を探る
+
+- Dylan Ward, Jürgen Ott, David S. Meier, Adam Ginsburg, Tierra M. Candelaria, Dana K. Baylis-Aguirre, Nazar Budaiev, Philip G. Edwards, Christian Henkel, James M. Jackson, Sergio Martín, Elisabeth A. C. Mills, Mark R. Morris, Fabian Walter (2026), *Searching for Water Masers in the Central Molecular Zone with SWAG*.
+- 使用版：[2612.27470v1](https://arxiv.org/abs/2612.27470v1)、初回公開2026-12-16。プレプリント（掲載決定未確認）。
+- [本文](https://arxiv.org/html/2612.27470v1)・[PDF](https://arxiv.org/pdf/2612.27470v1)。
+- 図1：原著図15。PDFから図領域を抽出・可逆WebP。swag-water-masers/images/figure-01.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- 図2：原著図16。PDFから図領域を抽出・可逆WebP。swag-water-masers/images/figure-02.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- 図3：原著図20。PDFから図領域を抽出・可逆WebP。swag-water-masers/images/figure-03.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- arXiv v1の概要ページのライセンスリンクと版別HTMLのCC BY 4.0表示を照合。著者自身の解析・計算・観測から作成した採用図に、第三者の図版転載または例外の権利表記は見当たらず。出版社版ではなく明示許諾のあるv1を使用。 図2・5は別研究（Candelaria et al., in prep）のNH3背景図を含むため採用しない。著者メタデータとPDFの一部綴りの差はPDF著者欄を優先。
+
+
+## 銀河系の外側ほど高くなる、炭素に富むミラ型変光星の割合
+
+- Noriyuki Matsunaga, Arief Ahmad (2026), *The carbon-rich fraction of Mira variables across the Galactic disk: a stellar-population perspective*.
+- 使用版：[2612.19972v1](https://arxiv.org/abs/2612.19972v1)、初回公開2026-12-12。PASJ掲載決定（arXiv Comments、正式DOI・巻未確認）。
+- [本文](https://arxiv.org/html/2612.19972v1)・[PDF](https://arxiv.org/pdf/2612.19972v1)。
+- 図1：原著図4。版別HTMLの原画像を取得・可逆WebP。galactic-carbon-miras/images/figure-01.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- 図2：原著図5。版別HTMLの原画像を取得・可逆WebP。galactic-carbon-miras/images/figure-02.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- 図3：原著図8。PDFから図領域を抽出・可逆WebP。galactic-carbon-miras/images/figure-03.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- arXiv v1の概要ページのライセンスリンクと版別HTMLのCC BY 4.0表示を照合。著者自身の解析・計算・観測から作成した採用図に、第三者の図版転載または例外の権利表記は見当たらず。出版社版ではなく明示許諾のあるv1を使用。
+
+
+## 太陽系の運動によって、遠方の銀河はどのように動いて見えるか
+
+- Tianqing Zhang, Risa H. Wechsler (2026), *Secular Parallax beyond the Local Group from Resolved Stars in Gaia DR4*.
+- 使用版：[2612.29414v1](https://arxiv.org/abs/2612.29414v1)、初回公開2026-12-17。ApJ投稿中（arXiv Comments）。
+- [本文](https://arxiv.org/html/2612.29414v1)・[PDF](https://arxiv.org/pdf/2612.29414v1)。
+- 図1：原著図4。PDFから図領域を抽出・可逆WebP。gaia-secular-parallax/images/figure-01.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- arXiv v1の概要ページのライセンスリンクと版別HTMLのCC BY 4.0表示を照合。著者自身の解析・計算・観測から作成した採用図に、第三者の図版転載または例外の権利表記は見当たらず。出版社版ではなく明示許諾のあるv1を使用。 Fig. 1のDSS背景写真は採用しない。図4のみで距離依存と全天方向・不確かさを説明でき、図5–6は重複・専門性から割愛。
+
+
+## 恒星の衝突で、より小さな星が大きな星の物質を吹き飛ばす
+
+- Julian Leon Saling, Michela Mapelli, M. Paola Vaccaro, Irene Paulus (2026), *Enhanced Mass Loss in Off-Axis Stellar Collisions Involving Terminal-Age Main-Sequence Stars*.
+- 使用版：[2612.24725v1](https://arxiv.org/abs/2612.24725v1)、初回公開2026-12-15。プレプリント（掲載決定未確認）。
+- [本文](https://arxiv.org/html/2612.24725v1)・[PDF](https://arxiv.org/pdf/2612.24725v1)。
+- 図1：原著図1。PDFから図領域を抽出・可逆WebP。stellar-collision-mass-loss/images/figure-01.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- 図2：原著図2。PDFから図領域を抽出・可逆WebP。stellar-collision-mass-loss/images/figure-02.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- arXiv v1の概要ページのライセンスリンクと版別HTMLのCC BY 4.0表示を照合。著者自身の解析・計算・観測から作成した採用図に、第三者の図版転載または例外の権利表記は見当たらず。出版社版ではなく明示許諾のあるv1を使用。
+
+
+## ALMAの新しい波長帯で探る、惑星になる前の小さな粒
+
+- James M. Miley, Elizabeth Artur de la Villarmois, Miguel Cárcamo, Sebastian Pérez, Anibal Sierra, John Ilee, Miguel Vioque (2026), *Probing pebbles with the first ALMA Band 1 image of the HD 163296 protoplanetary disc*.
+- 使用版：[2612.21925v1](https://arxiv.org/abs/2612.21925v1)、初回公開2026-12-14。A&A形式のプレプリント（掲載決定未確認）。
+- [本文](https://arxiv.org/html/2612.21925v1)・[PDF](https://arxiv.org/pdf/2612.21925v1)。
+- 図1：原著図1上段。版別HTMLの上段パネルのみ取得（他パネルを省略）・可逆WebP。alma-band1-pebbles/images/figure-01.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- 図2：原著図4。PDFから図領域を抽出・可逆WebP。alma-band1-pebbles/images/figure-02.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- 図3：原著図13。PDFから図領域を抽出・可逆WebP。alma-band1-pebbles/images/figure-03.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- arXiv v1の概要ページのライセンスリンクと版別HTMLのCC BY 4.0表示を照合。著者自身の解析・計算・観測から作成した採用図に、第三者の図版転載または例外の権利表記は見当たらず。出版社版ではなく明示許諾のあるv1を使用。 v1 PDFにはESO著作権表示もあるが、同一版のCC BY 4.0という明示ライセンスを適用。Fig.1上段は当該研究の観測。比較用の既存研究図自体を転載したパネルは不採用。
+
+
+## 巨大ブラックホールは、星の材料を温めている
+
+- Osase Omoruyi, Grant R. Tremblay, Michael Reefe, Francoise Combes, Megan Donahue, Jade A. Gray, Stefi A. Baum, Elizabeth L. Blanton, Esra Bulbul, Tracy E. Clarke, Thomas Connor, Timothy A. Davis, Alastair C. Edge, Louise O. V. Edwards, Andrew C. Fabian, Christine Forman, William R. Forman, Massimo Gaspari, Salmoli Ghosh, Pierre Guillard, Julie Hlavacek-Larrondo, Ralph P. Kraft, Yuan Li, Michael A. McDonald, Brian R. McNamara, Christopher P O'Dea, Patrick Ogle, J. B. Raymond Oonk, Fabio Pacucci, Scott W. Randall, H. R. Russell, Philippe Salomé, Aurora Simionescu, Yuanyuan Su, Ming Sun, Prathamesh Tamhane, Belinda Wilkes, Keduse Worku (2026), *Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597*.
+- 使用版：[2612.29438v1](https://arxiv.org/abs/2612.29438v1)、初回公開2026-12-17。MNRAS投稿中（arXiv Comments）。
+- [本文](https://arxiv.org/html/2612.29438v1)・[PDF](https://arxiv.org/pdf/2612.29438v1)。
+- 図1：原著図5。PDFから図領域を抽出・可逆WebP。abell-2597-molecular-heating/images/figure-01.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- 図2：原著図7。PDFから図領域を抽出・可逆WebP。abell-2597-molecular-heating/images/figure-02.webp。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+- arXiv v1の概要ページのライセンスリンクと版別HTMLのCC BY 4.0表示を照合。著者自身の解析・計算・観測から作成した採用図に、第三者の図版転載または例外の権利表記は見当たらず。出版社版ではなく明示許諾のあるv1を使用。 図5・7は当該研究のJWST解析図。別研究図を改変したFig.8、複合観測図Fig.1/10を避けた。
