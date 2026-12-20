@@ -26,7 +26,7 @@ ARCHIVE_DESCRIPTION = "プロフィール、研究、教育、資料、記事な
 WEB_SUB_ENABLED = True
 WEB_SUB_HUB = "https://pubsubhubbub.appspot.com/"
 UPDATES_TITLE = "新着記事"
-UPDATES_DESCRIPTION = "中島の研究ウォッチ、天文学ニュースウォッチ、雑感の新着記事を公開日順に掲載します。"
+UPDATES_DESCRIPTION = "研究成果、研究・計算ノート、中島の研究ウォッチ、天文学ニュースウォッチ、雑感の新着記事を公開日順に掲載します。"
 SITE_NAME = "中島淳一"
 BLOG = SITE + UPDATES + "#blog"
 FEEDS = {
@@ -133,7 +133,9 @@ class Page(HTMLParser):
             elif "modified" in classes:
                 kind = "modified"
         elif tag == "br":
-            self.handle_data(" ")
+            if not ("title-break" in classes and self.active and self.active[-1].kind == "h1"
+                    and self.active[-1].text.endswith(("、", "。"))):
+                self.handle_data(" ")
 
         if kind:
             block = TextBlock(tag, kind)
@@ -349,9 +351,8 @@ class Article:
 def read_article(page, now):
     channel = article_feed(page.path)
     dates = publication_values(page, channel)
-    research_article = page.path.startswith("/research/") and bool(dates or page.select("published"))
-    research_article |= page.path == "/research/athenapp-mhd-experiments/"
-    if not channel and not research_article:
+    standalone_article = not channel and bool(dates or page.select("published"))
+    if not channel and not standalone_article:
         return None
     explicit = [block.times[0][1] for block in page.select("published")]
     if explicit:
@@ -376,12 +377,14 @@ def read_article(page, now):
             backwards = modified < published
         if backwards:
             raise ValueError(f"{page.path}: revision precedes publication")
-    section = FEEDS[channel][1] if channel else None
+    section = FEEDS[channel][1] if channel else archive_section(page.path)
+    if page.path.startswith(("/notes/", "/resources/")) or page.path == "/research/athenapp-mhd-experiments/":
+        section = "研究・計算ノート"
     if channel == "/thoughts/" and (blocks := page.select("thoughts-meta")):
         category = blocks[0].text.partition("·")[2].strip()
         section = category or section
     author = explicit_text(page, "site-author")
-    if research_article and not author:
+    if standalone_article and not author:
         bylines = [
             match[1].strip()
             for block in page.select("article-date")
@@ -707,7 +710,7 @@ def build(root, now, date_rows=None):
                 "evidence": evidence or "",
             })
 
-    candidates = [article for article in articles.values() if article.channel]
+    candidates = list(articles.values())
     ordered = ordered_articles(a for a in candidates if a.published is not None)
     watch_articles = [article for article in candidates if article.channel == "/paper-watch/"]
     watch_dates = [calendar_day(article.published) for article in watch_articles if article.published is not None]

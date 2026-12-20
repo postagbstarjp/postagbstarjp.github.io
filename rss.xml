@@ -3,7 +3,7 @@
   <channel>
     <title>新着記事</title>
     <link>https://postagbstarjp.github.io/updates/</link>
-    <description>中島の研究ウォッチ、天文学ニュースウォッチ、雑感の新着記事を公開日順に掲載します。 公開時刻が不明な記事は日付のみを記載します。</description>
+    <description>研究成果、研究・計算ノート、中島の研究ウォッチ、天文学ニュースウォッチ、雑感の新着記事を公開日順に掲載します。 公開時刻が不明な記事は日付のみを記載します。</description>
     <language>ja</language>
     <atom:link href="https://postagbstarjp.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
@@ -61,6 +61,14 @@
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/swag-water-masers/</guid>
       <description>銀河中心の水メーザー593源を調べ、進化した星では水とSiOのメーザーが示す速度の違いから恒星風の加速を検討した研究です。</description>
       <category>中島の研究ウォッチ</category>
+      <dc:date>2026-12-19</dc:date>
+    </item>
+    <item>
+      <title>謎の天体を包むガスを、電波で描く</title>
+      <link>https://postagbstarjp.github.io/research/iras-19312-sio-imaging/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/research/iras-19312-sio-imaging/</guid>
+      <description>電波干渉計VLAでIRAS 19312+1950のSiOメーザーの絶対位置を決定し、熱的なSiO放射の分布を速度ごとに画像化。中心の天体と周囲の分子雲との関係を探った研究を紹介します。</description>
+      <category>研究成果</category>
       <dc:date>2026-12-19</dc:date>
     </item>
     <item>
@@ -432,6 +440,14 @@
       <dc:date>2026-11-15</dc:date>
     </item>
     <item>
+      <title>重力不安定（ジーンズ不安定）</title>
+      <link>https://postagbstarjp.github.io/notes/jeans-instability/</link>
+      <guid isPermaLink="true">https://postagbstarjp.github.io/notes/jeans-instability/</guid>
+      <description>天文学ノート。星間ガスの重力不安定（ジーンズ不安定）を、理想気体、力の比較、線形解析、等温・断熱収縮の順に数式と図で解説します。</description>
+      <category>研究・計算ノート</category>
+      <dc:date>2026-11-14</dc:date>
+    </item>
+    <item>
       <title>伴星がいても、星の脈動は変わらないのか</title>
       <link>https://postagbstarjp.github.io/paper-watch/binary-agb-atmospheres-co5bold/</link>
       <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/binary-agb-atmospheres-co5bold/</guid>
@@ -470,22 +486,6 @@
       <description>Mahaniらは矮小銀河NGC 6822の進化星1,610天体の赤外線観測から、星が周囲へ放出するガスと塵の量を推定した。別の推定法との比較から、モデルの仮定による不確かさも示した。</description>
       <category>中島の研究ウォッチ</category>
       <dc:date>2026-11-14</dc:date>
-    </item>
-    <item>
-      <title>とても重い白色矮星は、どのように生まれたのか</title>
-      <link>https://postagbstarjp.github.io/paper-watch/ultramassive-white-dwarf-mergers/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/ultramassive-white-dwarf-mergers/</guid>
-      <description>JewettらはGaiaで選んだ高温・大質量の白色矮星候補を分光した。実効温度11,000 K以上を基準とした標本では、太陽の1.3倍を超える質量の白色矮星の約半数が合体で生まれたと推定した。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-11-14</dc:date>
-    </item>
-    <item>
-      <title>かすかな降着の光から、44組の共生星を見つける</title>
-      <link>https://postagbstarjp.github.io/paper-watch/galah-low-accretion-symbiotic-stars/</link>
-      <guid isPermaLink="true">https://postagbstarjp.github.io/paper-watch/galah-low-accretion-symbiotic-stars/</guid>
-      <description>Munariらは長期分光と多波長観測から、弱い降着を示す44個の新しい共生星を確認しています。</description>
-      <category>中島の研究ウォッチ</category>
-      <dc:date>2026-11-07</dc:date>
     </item>
   </channel>
 </rss>

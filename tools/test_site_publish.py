@@ -197,6 +197,23 @@ class PublishingTests(unittest.TestCase):
         self.assertEqual(len(self.items(outputs, "paper-watch/rss.xml")), 50)
         self.assertEqual(len(self.schema(outputs, "/updates/")[2]["itemListElement"]), 61)
 
+    def test_standalone_articles_join_general_feed_with_original_date(self):
+        research = "/research/example/"
+        note = "/notes/example/"
+        guide = "/resources/guide/"
+        self.write_page(research, '<p class="article-date">記事公開日：<time datetime="2026-11-28">11月28日</time></p>',
+                        title='星を探す、<br class="title-break">電波の手がかり')
+        self.write_page(note, '<p><time class="published" datetime="2026-11-27">11月27日</time></p>')
+        self.write_page(guide, '<p class="article-date">情報確認：<time datetime="2026-11-29">11月29日</time></p>')
+        self.register(research, note, guide)
+        outputs = self.build()
+        items = self.items(outputs)
+        self.assertEqual([i.findtext("link") for i in items], [publish.SITE + research, publish.SITE + note])
+        self.assertEqual(items[0].findtext("title"), "星を探す、電波の手がかり")
+        self.assertEqual([i.findtext("category") for i in items], ["研究成果", "研究・計算ノート"])
+        self.assertEqual([i.findtext(f"{{{publish.DC}}}date") for i in items], ["2026-11-28", "2026-11-27"])
+        self.assertEqual(self.items(outputs, "paper-watch/rss.xml"), [])
+
     def test_research_watch_summary_counts_latest_day_and_check_detects_stale_home(self):
         dated_pages = (
             (WATCH, "2026-11-21"),
