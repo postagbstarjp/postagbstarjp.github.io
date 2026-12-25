@@ -214,6 +214,25 @@ class PublishingTests(unittest.TestCase):
         self.assertEqual([i.findtext(f"{{{publish.DC}}}date") for i in items], ["2026-11-28", "2026-11-27"])
         self.assertEqual(self.items(outputs, "paper-watch/rss.xml"), [])
 
+    def test_home_watch_caps_links_only_in_editorial_order(self):
+        paths = [f"/paper-watch/item-{n}/" for n in range(26)]
+        for path in paths:
+            self.write_page(path, '<p class="article-date">記事公開：<time datetime="2026-11-28">公開日</time></p>')
+        self.register(*paths)
+        items = [f'<li><a href=".{path}">{path}</a></li>' for path in reversed(paths)]
+        other = '<ul class="other">' + "".join(items) + '</ul>'
+        for count in (3, 8, 9, 26):
+            with self.subTest(count=count):
+                topics = '<ul class="watch-topics">' + "\n".join(items[:count]) + '</ul>'
+                self.write_page("/", '<p id="research-watch-summary"></p>' + topics + other)
+                outputs = self.build()
+                home = outputs[Path("index.html")].decode()
+                expected = "\n".join(items[:min(count, 8)])
+                self.assertIn(f'<ul class="watch-topics">{expected}</ul>' + other, home)
+                self.assertIn("に26本を追加。全26記事。", home)
+                self.assertEqual(len(self.items(outputs, "paper-watch/rss.xml")), 26)
+                self.assertEqual(publish.limit_home_watch(home), home)
+
     def test_research_watch_summary_counts_latest_day_and_check_detects_stale_home(self):
         dated_pages = (
             (WATCH, "2026-11-21"),

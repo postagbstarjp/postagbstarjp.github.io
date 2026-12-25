@@ -42,6 +42,7 @@ SITEMAP = "http://www.sitemaps.org/schemas/sitemap/0.9"
 SITE_ZONE = timezone(timedelta(hours=8))
 HEAD_MARKER = "site-publish head"
 HOME_MARKER = "site-publish links"
+HOME_WATCH_LIMIT = 8
 FOOTER_MARKER = "site-publish footer navigation"
 ANALYTICS_MARKER = "site-publish analytics"
 BEACON = "https://static.cloudflareinsights.com/beacon.min.js"
@@ -418,6 +419,17 @@ def watch_summary(source, text):
     return updated
 
 
+def limit_home_watch(source):
+    # Preserve the editor's order. Only the homepage teaser has a display limit.
+    def trim(match):
+        items = list(re.finditer(r"<li\b[^>]*>.*?</li>", match[2], re.S))
+        if len(items) <= HOME_WATCH_LIMIT:
+            return match[0]
+        return match[1] + match[2][:items[HOME_WATCH_LIMIT - 1].end()] + match[2][items[-1].end():] + match[3]
+
+    return re.sub(r'(<ul class="watch-topics"[^>]*>)(.*?)(</ul>)', trim, source, flags=re.S)
+
+
 def rss_link(channel):
     path, name, _ = FEEDS[channel]
     return f'<link rel="alternate" type="application/rss+xml" title="{escape(name)}（RSS）" href="{SITE + path}">'
@@ -752,7 +764,7 @@ def build(root, now, date_rows=None):
             source = insert_block(source, "</head>", HEAD_MARKER, newline.join(additions))
         if path == "/":
             source = common_navigation(source, header=True)
-            source = watch_summary(source, home_watch)
+            source = limit_home_watch(watch_summary(source, home_watch))
         elif path == "/paper-watch/":
             source = watch_summary(source, listing_watch)
         outputs[source_path(path)] = analytics_head(common_navigation(source)).encode("utf-8")
