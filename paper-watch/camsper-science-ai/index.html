@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="共同研究で蓄えた知識や道具をAIが使うと何が変わるか。天文学の課題などで同じモデルを二つの環境で試した結果を見ます。"><title>同じAIでも、観測チームの資料と道具が使えると何が変わるか｜中島の研究ウォッチ｜中島淳一</title>
+<link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="../paper-watch.css">
+<link rel="canonical" href="https://postagbstarjp.github.io/paper-watch/camsper-science-ai/">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+<!-- site-publish head -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://postagbstarjp.github.io/paper-watch/camsper-science-ai/#webpage","url":"https://postagbstarjp.github.io/paper-watch/camsper-science-ai/","name":"同じAIでも、観測チームの資料と道具が使えると何が変わるか","description":"共同研究で蓄えた知識や道具をAIが使うと何が変わるか。天文学の課題などで同じモデルを二つの環境で試した結果を見ます。","inLanguage":"ja","isPartOf":{"@id":"https://postagbstarjp.github.io/#website"},"mainEntity":{"@id":"https://postagbstarjp.github.io/paper-watch/camsper-science-ai/#article"}},{"@type":"BlogPosting","@id":"https://postagbstarjp.github.io/paper-watch/camsper-science-ai/#article","url":"https://postagbstarjp.github.io/paper-watch/camsper-science-ai/","headline":"同じAIでも、観測チームの資料と道具が使えると何が変わるか","description":"共同研究で蓄えた知識や道具をAIが使うと何が変わるか。天文学の課題などで同じモデルを二つの環境で試した結果を見ます。","inLanguage":"ja","mainEntityOfPage":{"@id":"https://postagbstarjp.github.io/paper-watch/camsper-science-ai/#webpage"},"isPartOf":{"@id":"https://postagbstarjp.github.io/updates/#blog"},"articleSection":"中島の研究ウォッチ","datePublished":"2026-12-25"}]}</script>
+<link rel="alternate" type="application/rss+xml" title="中島の研究ウォッチ（RSS）" href="https://postagbstarjp.github.io/paper-watch/rss.xml">
+<!-- /site-publish head -->
+<!-- site-publish analytics -->
+  <script src="/analytics-consent.js?v=20261206.2" defer></script>
+<!-- /site-publish analytics -->
+</head><body class="research-page watch-page">
+<a class="skip-link" href="#main">本文へ移動</a>
+<header class="site-header"><div class="header-inner"><a class="site-name" href="../../" aria-label="中島淳一 ホーム"><span lang="ja">中島淳一</span><span lang="en">Jun-ichi Nakashima</span></a><p class="site-description" lang="en">Astronomy, notes &amp; essays</p></div></header>
+<main id="main" class="research-main" tabindex="-1"><nav class="article-nav" aria-label="現在の位置"><a href="../../">ホーム</a><span aria-hidden="true"> / </span><a href="../">中島の研究ウォッチ</a><span aria-hidden="true"> / </span><span aria-current="page">同じAIでも、観測チームの資料と道具が使えると何が変わるか</span></nav>
+<article aria-labelledby="article-title"><header class="article-header"><p class="eyebrow" lang="en">Research Watch</p>
+<p class="article-date">記事公開日：<time datetime="2026-12-25">2026年12月25日</time> · 他の研究者の論文紹介</p>
+<h1 id="article-title">同じAIでも、観測チームの資料と道具が使えると何が変わるか</h1>
+<p class="article-lead">観測データの処理に失敗したとき、直前に使ったソフトウェアの版や、その晩の装置の状態を知っている人なら、すぐに理由に気づくことがあります。その手がかりが共同研究の記録にしかなければ、一般に公開された知識だけで答えるAIには難しい相談です。</p>
+<p class="paper-status">プレプリント<br><a href="https://arxiv.org/abs/2612.39236v1">原著を読む（arXiv・v1）</a></p></header>
+<div class="article-body"><section aria-labelledby="section-1"><h2 id="section-1">共同研究の中で使える道具</h2>
+<p>CAMSPERはこうした作業の管理を研究単位にまとめることを目指すプラットフォームです。論文では、プロジェクト内の知識やツール、AIモデル、計算基盤を結びつけ、どの資料にアクセスできるか、どのモデルを使えるか、実行に承認が必要かといった規則を設定する仕組みを紹介しています。</p>
+<p>例えば、多数の天体を同時に分光観測するWEAVEのプロジェクトでは、ある観測がどの段階まで処理されたかを調べる作業と、処理をやり直す作業とで、必要な権限が違います。過去の実行記録を調べ、次に何をすればよいかを提案してもらうところまでなら、観測データに手を加えずに済みます。</p>
+<p>研究者にとって、AIにコードを生成させることと、実行権限を与えることは別の問題です。例えば未公開のデータを外部サービスへ送らずに処理することや、解析の実行経緯を記録することは、研究の再現性や情報管理に関わります。このシステムはそれらを個々のやり取りではなくプロジェクト全体の規則として扱います。</p>
+</section>
+<section aria-labelledby="section-2"><h2 id="section-2">同じ問題でどれだけ差が出たか</h2>
+<p>著者らは、同じモデルに単独で答えさせた場合と、資料を探したり道具を呼び出したりできる環境で答えさせた場合を比べました。公開の課題には天文学の道具を使う40問のほか、情報検索や推論、プログラミングなど60問、二つの公開文書の情報を合わせる48問があります。</p>
+<figure class="research-figure"><a href="./images/fig2.webp" aria-label="図を拡大：九つの組のどれも青が灰色より長く、上の組では差が大きい。"><img src="./images/fig2.webp" width="1004" height="1712" loading="lazy" decoding="async" alt="九つの組のどれも青が灰色より長く、上の組では差が大きい。"></a><figcaption><span class="figure-number">図1</span>横軸は課題に正答した割合（%）。灰色は単独、青は同じモデルをCAMSPERで使った結果。横線は95%信頼区間、右に正答数と採点数が示されています。比較する組ごとに使える資料や課題が違います。<span class="figure-source">Molaeinezhad et al. (2026), 2612.39236v1 原著図2。著者による対応のある比較試験。 <a href="https://arxiv.org/pdf/2612.39236v1#page=5">原著図・キャプション</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>。PDFから図全体を抽出し、可逆WebPに変換。</span><details class="figure-zoom"><summary>図を原寸で拡大する</summary><div class="figure-zoom-panel" tabindex="0" role="region" aria-label="拡大図。スクロールで全体を確認できます"><img src="./images/fig2.webp" width="1004" height="1712" loading="lazy" decoding="async" alt="拡大図：九つの組のどれも青が灰色より長く、上の組では差が大きい。"></div></details></figcaption></figure>
+<p>40問と60問と48問を足すと148問です。ところが、図の右側にはそれより小さな数が並びます。ある問いで一方の結果しか得られなければ、同じ問いをもう一方がどう解いたかを比べられません。そろって採点できた問いが何問あるかを確認してから、棒の長さを見る必要があります。</p>
+<p>また、横線の長さは一つの方式の正答率の推定に伴う幅です。二本の横線が重なって見えるかどうかだけで、同じ問いへの解答を比較した結果を判定することはできません。</p>
+<p>一番上の組では、両方で採点できた142問のうち、単独では58問、道具と資料を利用した場合は111問に正答しました。一方、もともと52問中43問に正答していた組では48問になりました。この差について、同じ問いでの正誤の入れ替わりを使った検定の結果はp＝0.062でした。</p>
+<p>例えば、正答数が43から48に増えるとき、五つの誤答が正答に変わり、それ以外は全部同じだったとします。一方で、七つ直る代わりに、以前は正しかった二つが誤答になっても同じ点数です。前者なら変化した五つすべてで成績が良くなり、後者では変化した九つのうち七つで良くなります。正答数の差からは見えない、この変化の向きの偏りを調べます。</p>
+<p>仮に改善も悪化も同じ確率で、五つの問いの結果が独立に変化すれば、五つとも同じ向きに変わる確率は、両方向を合わせて32分の2です。少数の問いで得た結果ほど、一問の違いが判断を大きく左右します。</p>
+<p>図の各組で分母が違うのは、アクセスできる範囲が異なるうえ、双方で回答と採点がそろった問いを集計しているからです。難しい問いで回答が返らなければ、その失敗は正答率に入りません。実際の観測現場でどれだけ仕事を任せられるかを考えるには、正答率とともに、どんな依頼に答えが返らなかったかも知りたくなります。</p>
+</section></div>
+<section class="paper-information" aria-labelledby="paper-title"><p class="eyebrow" lang="en">Original paper</p><h2 id="paper-title">原著・出典情報</h2>
+<p class="paper-name" lang="en">CAMSPER: a governed agentic AI platform for data-intensive science</p><p class="paper-authors" lang="en">A. Molaeinezhad, M. Riello, N. A. Walton, R. Daniels, F. De Angeli, E. A. González-Solares, D. Bressan, G. D&#x27;Ago, L. Smith, T. Whitmarsh, P. Burgess</p>
+<p>arXiv:2612.39236v1 · 初回公開 2026/12/23（UTC）<br>プレプリント</p>
+<p><a href="https://arxiv.org/abs/2612.39236v1">原著の概要・出版状態</a> · <a href="https://arxiv.org/pdf/2612.39236v1">原著PDF</a></p>
+<p class="paper-note">2026年12月25日確認。記事は上記v1に基づきます。<a href="../sources.md">出典・図版記録</a></p></section>
+<nav class="article-return" aria-label="関連ページへの案内"><a href="../">← 中島の研究ウォッチ一覧</a><a href="../../">ホームへ戻る</a></nav>
+</article></main><footer class="site-footer"><div class="footer-inner"><!-- site-publish footer navigation -->
+      <nav class="site-common-nav" aria-label="フッターのサイト共通メニュー">
+        <ul>
+          <li><a href="/updates/">新着記事</a></li>
+          <li><a href="/rss.xml">RSSで購読</a></li>
+          <li><a href="/archive/">サイト総目録</a></li>
+          <li><a href="/privacy/">プライバシーポリシー</a></li>
+          <li id="analytics-settings" hidden><button type="button">アクセス解析の設定</button></li>
+        </ul>
+      </nav>
+<!-- /site-publish footer navigation -->
+<p class="copyright"><span aria-hidden="true">©</span> Jun-ichi Nakashima</p></div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "af9dc6af89aa4a5196e4b3d14166c4e8"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
