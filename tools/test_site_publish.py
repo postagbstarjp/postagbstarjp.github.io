@@ -59,6 +59,55 @@ class PublishingTests(unittest.TestCase):
         payload = re.search(r'<script type="application/ld\+json">(.*?)</script>', html)
         return json.loads(payload[1])["@graph"]
 
+    def test_profile_identity_links(self):
+        profile = "/profile/"
+        graph = self.schema(self.build(), profile)
+        self.assertNotIn("sameAs", graph[1])
+        self.assertNotIn("identifier", graph[1])
+
+        self.write_page("/", (
+            '<p id="research-watch-summary">旧集計</p>'
+            '<a data-profile-identity href="https://example.org/home">Home</a>'
+        ))
+        links = (
+            '<a href="https://example.org/university">大学</a>'
+            '<a href="https://example.org/paper">論文</a>'
+            '<a href="https://example.org/other">他のリンク</a>'
+            '<a data-profile-identity href="https://example.org/author?id=1&amp;lang=ja">Author</a>'
+        )
+        self.write_page(profile, links)
+        person = self.schema(self.build(), profile)[1]
+        author = "https://example.org/author?id=1&lang=ja"
+        self.assertEqual(person["sameAs"], [author])
+        self.assertNotIn("identifier", person)
+
+        orcid = "https://orcid.org/0000-0003-3324-9462"
+        self.write_page(profile, links + f'<a data-profile-identity href="{orcid}">ORCID</a>')
+        outputs = self.build()
+        graph = self.schema(outputs, profile)
+        self.assertEqual([node["@type"] for node in graph], ["ProfilePage", "Person"])
+        page, person = graph
+        self.assertEqual(page["mainEntity"], {"@id": publish.PERSON})
+        self.assertNotIn("sameAs", page)
+        self.assertEqual(person["@id"], publish.PERSON)
+        self.assertEqual(person["sameAs"], [author, orcid])
+        self.assertEqual(person["identifier"], "0000-0003-3324-9462")
+        self.assertEqual(person["jobTitle"], "天文学者・大学教授")
+        self.assertEqual(len(person["knowsAbout"]), 7)
+        self.assertEqual(self.schema(outputs, "/")[0]["about"], page["mainEntity"])
+
+    def test_invalid_profile_identity_links(self):
+        for href in ("", "/relative", "http://example.org", "https:///missing",
+                     "https://user:pass@example.org", "https://example.org/#person",
+                     "https://example.org/a b"):
+            with self.subTest(href=href):
+                link = f'<a data-profile-identity href="{href}">Author</a>'
+                with self.assertRaisesRegex(ValueError, "Invalid researcher identity URL"):
+                    publish.Page("/profile/", link)
+        link = '<a data-profile-identity href="https://example.org/author">Author</a>'
+        with self.assertRaisesRegex(ValueError, "Duplicate researcher identity URL"):
+            publish.Page("/profile/", link + link)
+
     def test_add_revise_remove_and_republish(self):
         body = '<p class="thoughts-meta"><time datetime="2026-11-28">11月28日</time> · 映画評論</p>'
         self.write_page(SECOND, body)
