@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://postagbstarjp.github.io"
 WEBSITE = SITE + "/#website"
 PERSON = SITE + "/profile/#person"
+ORCID = "0000-0003-3324-9462"
 UPDATES = "/updates/"
 ARCHIVE = "/archive/"
 ARCHIVE_TITLE = "サイト総目録"
@@ -85,11 +86,21 @@ class Page(HTMLParser):
         self.structured = False
         self.excluded = False
         self.rss = []
+        self.profile_identity_urls = []
         self.feed(source)
         self.close()
 
     def handle_starttag(self, tag, attrs):
         attrs = {key: value or "" for key, value in attrs}
+        if self.path == "/profile/" and tag == "a" and "data-profile-identity" in attrs:
+            href = attrs.get("href", "")
+            parsed = urlsplit(href)
+            if (parsed.scheme != "https" or not parsed.hostname or "@" in parsed.netloc
+                    or "#" in href or any(c.isspace() for c in href)):
+                raise ValueError("Invalid researcher identity URL")
+            if href in self.profile_identity_urls:
+                raise ValueError("Duplicate researcher identity URL")
+            self.profile_identity_urls.append(href)
         classes = set(attrs.get("class", "").split())
         kind = None
         if tag == "html":
@@ -496,8 +507,18 @@ def page_schema(page, article):
         data["about"] = ref(PERSON)
     elif page.path == "/profile/":
         data.update({"@type": "ProfilePage", "mainEntity": ref(PERSON)})
-        nodes.append({"@type": "Person", "@id": PERSON, "name": SITE_NAME,
-                      "alternateName": "Jun-ichi Nakashima", "url": url})
+        identity = {
+            "@type": "Person", "@id": PERSON, "name": SITE_NAME,
+            "alternateName": "Jun-ichi Nakashima", "url": url,
+            "jobTitle": "天文学者・大学教授",
+            "knowsAbout": ["天文学", "電波天文学", "晩期型星", "恒星質量放出",
+                           "星周エンベロープ", "天体メーザー", "分子天体物理"],
+        }
+        if page.profile_identity_urls:
+            identity["sameAs"] = page.profile_identity_urls
+            if f"https://orcid.org/{ORCID}" in page.profile_identity_urls:
+                identity["identifier"] = ORCID
+        nodes.append(identity)
     elif page.path in FEEDS or page.path in {
         "/resources/", "/resources/observatories/", "/resources/learning/",
         "/resources/ai-tools/", "/resources/review-guides/", "/resources/numerical-astrophysics/",
